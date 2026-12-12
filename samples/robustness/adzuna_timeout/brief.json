@@ -1,0 +1,28 @@
+{
+  "role": "MLOps Engineer",
+  "location": "Hyderabad",
+  "summary": "No active MLOps Engineer postings were returned in Hyderabad across the configured search windows. Broaden role keywords or geographic scope before launching outreach.",
+  "insights": [
+    {
+      "finding": "0 active postings matched MLOps Engineer in Hyderabad.",
+      "confidence": "Low",
+      "supporting_postings": 0
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "MLOps Engineer",
+    "salary_band": "Not disclosed (0 matching postings)",
+    "top_skills_to_lead_with": []
+  },
+  "hiring_outlook": "Hard to fill",
+  "outlook_reason": "0 active postings matched MLOps Engineer in Hyderabad.",
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analysed": 0,
+    "assumptions_made": [
+      "Adzuna predicted salaries (salary_is_predicted=True) were treated as not disclosed and excluded from compensation statistics.",
+      "Confidence thresholds: High (>= 30 postings) stabilizes skill and salary distributions against single-employer skew; Medium (10-29 postings) is directional with sample-size caveats; Low (< 10 postings) reflects thin evidence."
+    ]
+  }
+}

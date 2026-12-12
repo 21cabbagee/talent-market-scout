@@ -1,0 +1,46 @@
+{
+  "role": "Backend Engineer",
+  "location": "Bangalore",
+  "summary": "Analysis of 250 active Backend Engineer postings in Bangalore shows ongoing employer demand with a median posting age of 7.0 days. Compensation is disclosed in 250 postings (100.0% disclosure rate).",
+  "insights": [
+    {
+      "finding": "Captured 250 active postings for Backend Engineer in Bangalore with a median posting age of 7.0 days.",
+      "confidence": "High",
+      "supporting_postings": 250
+    },
+    {
+      "finding": "Python is the most requested skill, appearing in 250 of 250 postings (100.0%).",
+      "confidence": "High",
+      "supporting_postings": 250
+    },
+    {
+      "finding": "Employer 0 leads active demand with 1 postings.",
+      "confidence": "Low",
+      "supporting_postings": 1
+    },
+    {
+      "finding": "Disclosed annual compensation spans INR 1,000,000 (P25) to INR 1,000,000 (P75), with median INR 1,000,000.",
+      "confidence": "High",
+      "supporting_postings": 250
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Backend Engineer",
+    "salary_band": "INR 1,000,000 - 1,000,000 / year (median INR 1,000,000)",
+    "top_skills_to_lead_with": [
+      "Python",
+      "SQL"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "250 active postings observed in Bangalore (100.0% salary disclosure).",
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analysed": 250,
+    "assumptions_made": [
+      "Adzuna predicted salaries (salary_is_predicted=True) were treated as not disclosed and excluded from compensation statistics.",
+      "Confidence thresholds: High (>= 30 postings) stabilizes skill and salary distributions against single-employer skew; Medium (10-29 postings) is directional with sample-size caveats; Low (< 10 postings) reflects thin evidence."
+    ]
+  }
+}

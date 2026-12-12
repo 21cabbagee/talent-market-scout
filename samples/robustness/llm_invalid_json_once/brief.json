@@ -1,0 +1,46 @@
+{
+  "role": "Data Scientist",
+  "location": "Bangalore",
+  "summary": "Analysis of 10 active Data Scientist postings in Bangalore shows ongoing employer demand with a median posting age of 7.0 days. Compensation is disclosed in 10 postings (100.0% disclosure rate).",
+  "insights": [
+    {
+      "finding": "Captured 10 active postings for Data Scientist in Bangalore with a median posting age of 7.0 days.",
+      "confidence": "Medium",
+      "supporting_postings": 10
+    },
+    {
+      "finding": "Python is the most requested skill, appearing in 10 of 10 postings (100.0%).",
+      "confidence": "Medium",
+      "supporting_postings": 10
+    },
+    {
+      "finding": "DS Lab 0 leads active demand with 1 postings.",
+      "confidence": "Low",
+      "supporting_postings": 1
+    },
+    {
+      "finding": "Disclosed annual compensation spans INR 1,000,000 (P25) to INR 1,000,000 (P75), with median INR 1,000,000.",
+      "confidence": "Medium",
+      "supporting_postings": 10
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Scientist",
+    "salary_band": "INR 1,000,000 - 1,000,000 / year (median INR 1,000,000)",
+    "top_skills_to_lead_with": [
+      "Python",
+      "SQL"
+    ]
+  },
+  "hiring_outlook": "Favourable",
+  "outlook_reason": "10 active postings observed in Bangalore (100.0% salary disclosure).",
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analysed": 10,
+    "assumptions_made": [
+      "Adzuna predicted salaries (salary_is_predicted=True) were treated as not disclosed and excluded from compensation statistics.",
+      "Confidence thresholds: High (>= 30 postings) stabilizes skill and salary distributions against single-employer skew; Medium (10-29 postings) is directional with sample-size caveats; Low (< 10 postings) reflects thin evidence."
+    ]
+  }
+}
