@@ -1,6 +1,93 @@
 # Talent Market Scout
 
-An automated talent market intelligence agent built with LangGraph, Google Gemini, and the Adzuna Jobs API.
+An automated talent market intelligence agent built with **LangGraph**, **Google Gemini**, and the **Adzuna Jobs API**. Given a hiring request (such as `"Data Analyst, Bangalore"` or `"Engineer, Texas"`), the agent detects ambiguity, pauses for human-in-the-loop clarification when needed, plans and fetches live job postings with bounded retries, performs deterministic Python compensation and skill analytics, validates numeric grounding, and outputs structured `brief.json` and `brief.md` deliverables.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    START(["START"]) --> intake["intake_node (init defaults & load InMemoryStore currency)"]
+    intake --> check_clarity["check_clarity_node (ClarifyingDecision)"]
+    check_clarity -->|ambiguous & not done| ask_user["ask_user_node (interrupt)"]
+    ask_user -->|Command resume| apply_answers["apply_answers_node (merge & save currency)"]
+    apply_answers --> plan_search["plan_search_node (SearchPlan)"]
+    check_clarity -->|clear or done| plan_search
+    plan_search --> fetch["fetch_node (bind_tools search_jobs, max 4 calls)"]
+    fetch --> dedupe["dedupe_node (ID + normalized title/company/location)"]
+    dedupe -->|below target & retries < 2| broaden["broaden_search_node (widen days, location, titles)"]
+    broaden --> fetch
+    dedupe -->|target met or retries == 2| prepare["prepare_analysis_node (reset batch_extractions)"]
+    prepare -->|non-empty: Send x N| extract["extract_batch_node (<= 50 postings/batch)"]
+    prepare -->|empty postings| aggregate["aggregate_analysis_node (deterministic Python math)"]
+    extract --> aggregate
+    aggregate --> write_brief["write_brief_node (MarketBrief + numeric grounding)"]
+    write_brief --> END(["END"])
+
+    checkpointer[("MemorySaver (thread_id checkpoints)")] -.-> ask_user
+    store[("InMemoryStore (user_id currency preferences)")] -.-> intake
+    store -.-> apply_answers
+```
+
+## Two-Minute Setup
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+```
+
+Fill in `.env` with your free-tier keys:
+- `GOOGLE_API_KEY` from [Google AI Studio](https://aistudio.google.com/) (`GEMINI_MODEL` / `GEMINI_FALLBACK_MODEL` — e.g. `gemini-3.8-flash` and `gemini-3.5-flash-lite` on the current AI Studio Free Tier, or `gemini-2.5-flash-lite`)
+- `ADZUNA_APP_ID` and `ADZUNA_APP_KEY` from the [Adzuna Developer Portal](https://developer.adzuna.com/)
+
+## How to Run
+
+### Run Tests (Offline)
+
+```bash
+PYTHONPATH=src .venv/bin/python -m pytest -v
+```
+
+### Run Robustness Suite (All 9 Edge Cases, Offline)
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/run_robustness.py
+```
+
+### Run Live End-to-End Sample Generation & Independent Verification
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/generate_samples.py
+PYTHONPATH=src .venv/bin/python scripts/verify_brief.py
+```
+
+### Launch the Streamlit UI
+
+```bash
+PYTHONPATH=src .venv/bin/streamlit run app.py
+```
+
+### Resume a Paused Graph Programmatically
+
+```python
+from langgraph.types import Command
+from scout.graph import build_graph
+
+graph = build_graph()
+config = {"configurable": {"thread_id": "demo-thread-1"}}
+
+# 1. Ambiguous request pauses at ask_user_node via interrupt()
+graph.invoke({"raw_request": "Engineer, Texas", "user_id": "hiring_mgr_1"}, config=config)
+snapshot = graph.get_state(config)
+questions = snapshot.tasks[0].interrupts[0].value["questions"]
+
+# 2. Resume the exact thread with the user's clarification
+final_state = graph.invoke(
+    Command(resume="Senior Backend Software Engineer in Austin, Texas, paid in USD"),
+    config=config,
+)
+```
 
 ## Adzuna API v1 Specification
 
@@ -10,7 +97,7 @@ An automated talent market intelligence agent built with LangGraph, Google Gemin
 GET https://api.adzuna.com/v1/api/jobs/{country}/search/{page}
 ```
 
-- `{country}`: 2-letter lowercase ISO country code (e.g., `in`, `us`, `gb`, `ca`, `au`).
+- `{country}`: 2-letter lowercase ISO country code (e.g., `in`, `us`, `gb`, `ca`, `au`, `de`, `fr`, `nl`, `sg`).
 - `{page}`: 1-indexed page number (`>= 1`).
 
 ### Query Parameters
@@ -21,13 +108,11 @@ GET https://api.adzuna.com/v1/api/jobs/{country}/search/{page}
 | `app_key` | Adzuna Developer Application Key (`ADZUNA_APP_KEY`). |
 | `what` | Job title or keyword search query. |
 | `where` | Target city, region, or location string. |
-| `max_days_old` | Maximum posting age in days (e.g., `30`). |
+| `max_days_old` | Maximum posting age in days (default `30`). |
 | `results_per_page` | Number of postings per page (maximum `50`). |
 | `content-type` | Set to `application/json`. |
 
 ### Response `results[]` Fields
-
-Each object in the `results` array provides the following fields consumed by `normalize_adzuna_job`:
 
 | Field | Type / Format | Notes |
 | --- | --- | --- |
@@ -52,15 +137,18 @@ Each object in the `results` array provides the following fields consumed by `no
 | `Medium` | `10` to `29` postings | Directional evidence suitable for benchmarking, presented with a sample-size caveat. |
 | `Low` | `< 10` postings | Thin evidence; directional signal only. |
 
-### Methodology Limitations
+### Known Limitations
 
 - **Demand-only signal:** Job postings measure active employer demand, not the size or availability of the candidate supply pool.
-- **Predicted salaries excluded:** Adzuna postings marked `salary_is_predicted=True` or missing either salary bound are excluded from compensation percentiles.
+- **Predicted salaries excluded:** Adzuna postings with `salary_is_predicted=True` or missing either `salary_min` or `salary_max` are excluded from compensation percentiles (`P25`, `median`, `P75`), so low disclosure rates (e.g., 9.9% in Bangalore, 20.5% in Austin) narrow the pay sample.
+- **Hourly pay heuristic:** In `src/scout/tools.py`, disclosed salaries with `salary_max < 500` (or `salary_min < 500` when `salary_max` is absent) are inferred as `"hour"` and annualized at `HOURS_PER_YEAR = 2000`.
+- **Static FX rates:** Mixed-currency compensation is normalized using a fixed static table (`FX_TO_INR` in `src/scout/analysis.py`) rather than live market exchange rates.
+- **Free-tier API quotas:** Google AI Studio Free Tier models enforce daily request limits (e.g., 20 RPD on `gemini-3.8-flash`, triggering automatic fallback to `GEMINI_FALLBACK_MODEL` and `build_fallback_brief`), and Adzuna unbilled evaluation keys allow 25 test calls.
 
-## Setup & Tests
+## Project Layout
 
-```bash
-cp .env.example .env
-# Fill GOOGLE_API_KEY, ADZUNA_APP_ID, ADZUNA_APP_KEY in .env
-PYTHONPATH=src .venv/bin/python -m pytest -v
-```
+- `src/scout/`: Core package (`config.py`, `state.py`, `schemas.py`, `tools.py`, `analysis.py`, `brief.py`, `nodes.py`, `graph.py`).
+- `scripts/`: `generate_samples.py`, `verify_brief.py`, `run_robustness.py`.
+- `samples/`: Saved live runs (`run1_clear_data_analyst_bangalore/`, `run2_ambiguous_engineer_texas/`) and 9-case offline artifacts (`robustness/`).
+- `tests/`: Automated pytest suite (`39` tests across schemas, tools, clarify flow, plan/fetch, analysis, brief grounding, robustness, samples, and extras).
+- `app.py`: Standalone Streamlit UI.
