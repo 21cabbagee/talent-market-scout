@@ -6,7 +6,7 @@ import scout.graph as graph_mod
 import scout.nodes as nodes_mod
 import scout.tools as tools_mod
 from scout.graph import build_graph
-from scout.schemas import ClarifyingDecision, SearchPlan
+from scout.schemas import BatchExtraction, ClarifyingDecision, SearchPlan
 
 
 def _make_posting(job_id: str, title: str = "Data Analyst", company: str = "Acme", location: str = "Bangalore") -> dict:
@@ -43,6 +43,8 @@ def test_normal_fetch_and_dedupe_reaches_target_first_pass(monkeypatch):
                 max_days_old=30,
                 target_count=5,
             )
+        if schema is BatchExtraction:
+            return BatchExtraction(extractions=[])
         raise AssertionError(f"Unexpected schema {schema}")
 
     class FakeLLM:
@@ -102,7 +104,7 @@ def test_normal_fetch_and_dedupe_reaches_target_first_pass(monkeypatch):
     )
 
     assert result["fetch_attempts"] == 0
-    assert result["status"] == "analysed_stub"
+    assert result["status"] == "analysed"
     assert len(result["postings"]) == 5
     assert [p["id"] for p in result["postings"]] == ["1", "2", "3", "4", "5"]
     assert len(recorded_calls) == 2
@@ -126,6 +128,8 @@ def test_niche_request_caps_tool_calls_and_broaden_retries(monkeypatch):
                 max_days_old=30,
                 target_count=50,
             )
+        if schema is BatchExtraction:
+            return BatchExtraction(extractions=[])
         raise AssertionError(f"Unexpected schema {schema}")
 
     class OverEagerLLM:
@@ -189,7 +193,7 @@ def test_niche_request_caps_tool_calls_and_broaden_retries(monkeypatch):
     )
 
     assert result["fetch_attempts"] == 2
-    assert result["status"] == "analysed_stub"
+    assert result["status"] == "analysed"
     assert len(result["postings"]) == 6
     assert calls_per_round == [4, 4, 4]
     assert round_snapshots == [

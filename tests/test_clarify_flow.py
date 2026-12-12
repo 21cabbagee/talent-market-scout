@@ -7,7 +7,7 @@ import scout.nodes as nodes_mod
 import scout.tools as tools_mod
 from scout.graph import build_graph
 from scout.nodes import ClarifiedFields
-from scout.schemas import ClarifyingDecision, SearchPlan
+from scout.schemas import BatchExtraction, ClarifyingDecision, SearchPlan
 
 
 class _FakeToolLLM:
@@ -77,6 +77,8 @@ def test_clear_request_skips_pause(monkeypatch):
                 max_days_old=30,
                 target_count=5,
             )
+        if schema is BatchExtraction:
+            return BatchExtraction(extractions=[])
         raise AssertionError(f"Unexpected schema {schema}")
 
     monkeypatch.setattr(nodes_mod, "_invoke_structured_with_fallback", fake_structured)
@@ -90,7 +92,7 @@ def test_clear_request_skips_pause(monkeypatch):
     assert result["role"] == "Data Analyst"
     assert result["location"] == "Bangalore"
     assert result["clarifying_questions"] == []
-    assert result["status"] == "analysed_stub"
+    assert result["status"] == "analysed"
 
 
 def test_ambiguous_request_pauses_and_resumes_with_command(monkeypatch):
@@ -121,6 +123,8 @@ def test_ambiguous_request_pauses_and_resumes_with_command(monkeypatch):
                 max_days_old=30,
                 target_count=5,
             )
+        if schema is BatchExtraction:
+            return BatchExtraction(extractions=[])
         raise AssertionError(f"Unexpected schema {schema}")
 
     monkeypatch.setattr(nodes_mod, "_invoke_structured_with_fallback", fake_structured)
@@ -145,7 +149,7 @@ def test_ambiguous_request_pauses_and_resumes_with_command(monkeypatch):
     assert resumed_out["role"] == "Backend Software Engineer"
     assert resumed_out["location"] == "Austin, Texas"
     assert resumed_out["currency"] == "USD"
-    assert resumed_out["status"] == "analysed_stub"
+    assert resumed_out["status"] == "analysed"
     assert any("Clarification answers received" in note for note in resumed_out["run_notes"])
 
 
@@ -173,6 +177,8 @@ def test_vague_answer_is_logged_and_does_not_re_ask(monkeypatch):
                 max_days_old=30,
                 target_count=5,
             )
+        if schema is BatchExtraction:
+            return BatchExtraction(extractions=[])
         raise AssertionError(f"Unexpected schema {schema}")
 
     monkeypatch.setattr(nodes_mod, "_invoke_structured_with_fallback", fake_structured)

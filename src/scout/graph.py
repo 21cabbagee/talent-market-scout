@@ -4,17 +4,20 @@ from langgraph.checkpoint.memory import MemorySaver
 from langgraph.graph import END, START, StateGraph
 
 from scout.nodes import (
-    analyse_stub_node,
+    aggregate_analysis_node,
     apply_answers_node,
     ask_user_node,
     broaden_search_node,
     check_clarity_node,
     dedupe_node,
+    extract_batch_node,
     fetch_node,
     intake_node,
     plan_search_node,
+    prepare_analysis_node,
     route_after_clarity,
     route_after_dedupe,
+    route_to_batches,
 )
 from scout.state import ScoutState
 
@@ -31,7 +34,9 @@ def build_graph(checkpointer=None):
     builder.add_node("fetch", fetch_node)
     builder.add_node("dedupe", dedupe_node)
     builder.add_node("broaden_search", broaden_search_node)
-    builder.add_node("analyse", analyse_stub_node)
+    builder.add_node("prepare_analysis", prepare_analysis_node)
+    builder.add_node("extract_batch", extract_batch_node)
+    builder.add_node("aggregate_analysis", aggregate_analysis_node)
 
     builder.add_edge(START, "intake")
     builder.add_edge("intake", "check_clarity")
@@ -52,11 +57,17 @@ def build_graph(checkpointer=None):
         route_after_dedupe,
         {
             "broaden_search": "broaden_search",
-            "analyse": "analyse",
+            "analyse": "prepare_analysis",
         },
     )
     builder.add_edge("broaden_search", "fetch")
-    builder.add_edge("analyse", END)
+    builder.add_conditional_edges(
+        "prepare_analysis",
+        route_to_batches,
+        ["extract_batch", "aggregate_analysis"],
+    )
+    builder.add_edge("extract_batch", "aggregate_analysis")
+    builder.add_edge("aggregate_analysis", END)
 
     memory = checkpointer if checkpointer is not None else MemorySaver()
     return builder.compile(checkpointer=memory)

@@ -11,6 +11,15 @@ def _merge_postings(existing: list[dict[str, Any]], incoming: list[dict[str, Any
     return existing + incoming
 
 
+def _merge_batch_extractions(
+    existing: list[dict[str, Any]], incoming: list[dict[str, Any]]
+) -> list[dict[str, Any]]:
+    """Reducer that accumulates batch entity extractions or replaces on '__reset__'."""
+    if incoming and incoming[0].get("__reset__"):
+        return [item for item in incoming if not item.get("__reset__")]
+    return existing + incoming
+
+
 class ScoutState(TypedDict, total=False):
     raw_request: str
     role: Optional[str]
@@ -26,6 +35,7 @@ class ScoutState(TypedDict, total=False):
     fetch_attempts: int
     save_raw: bool
     raw_save_dir: Optional[str]
+    batch_extractions: Annotated[list[dict[str, Any]], _merge_batch_extractions]
     analysis_results: Optional[dict[str, Any]]
     brief: Optional[dict[str, Any]]
     run_notes: Annotated[list[str], operator.add]

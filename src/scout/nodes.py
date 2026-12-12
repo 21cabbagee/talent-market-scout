@@ -4,9 +4,10 @@ from typing import Any, Literal
 
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
-from langgraph.types import interrupt
+from langgraph.types import Send, interrupt
 from pydantic import BaseModel, Field
 
+from scout.analysis import chunk_postings, compute_market_stats, extract_batch_entities
 from scout.config import settings
 from scout.schemas import ClarifyingDecision, SearchPlan
 from scout.state import ScoutState
@@ -468,8 +469,8 @@ def broaden_search_node(state: ScoutState) -> dict[str, Any]:
     }
 
 
-def analyse_stub_node(state: ScoutState) -> dict[str, Any]:
-    """Phase 4 placeholder for analyse before Phase 5 implements batched Gemini analysis."""
+def prepare_analysis_node(state: ScoutState) -> dict[str, Any]:
+    """Reset batch_extractions and log any retry shortfall before parallel extraction."""
     plan = state.get("search_plan") or {}
     required = max(5, int(plan.get("target_count", 50)))
     postings = state.get("postings", [])
@@ -480,6 +481,44 @@ def analyse_stub_node(state: ScoutState) -> dict[str, Any]:
             f"{MAX_BROADEN_RETRIES} broaden-and-refetch retries."
         )
     return {
+        "batch_extractions": [{"__reset__": True}],
         "run_notes": notes,
-        "status": "analysed_stub",
+        "status": "analysing",
+    }
+
+
+def route_to_batches(state: ScoutState) -> list[Send] | Literal["aggregate_analysis"]:
+    """Fan out postings in chunks of 50 via LangGraph Send API, or aggregate if empty."""
+    postings = state.get("postings", [])
+    if not postings:
+        return "aggregate_analysis"
+    chunks = chunk_postings(postings)
+    return [
+        Send("extract_batch", {"batch_index": idx, "batch_postings": chunk})
+        for idx, chunk in enumerate(chunks)
+    ]
+
+
+def extract_batch_node(state: dict[str, Any]) -> dict[str, Any]:
+    """Extract canonical employers and skills for a single 50-posting batch."""
+    batch_postings = state.get("batch_postings", [])
+    results = extract_batch_entities(
+        batch_postings, invoke_fn=_invoke_structured_with_fallback
+    )
+    return {"batch_extractions": results}
+
+
+def aggregate_analysis_node(state: ScoutState) -> dict[str, Any]:
+    """Run deterministic Python market analytics and append assumptions to run_notes."""
+    postings = state.get("postings", [])
+    extractions = state.get("batch_extractions", [])
+    stats = compute_market_stats(
+        postings=postings,
+        extractions=extractions,
+        target_currency=state.get("currency", "INR"),
+    )
+    return {
+        "analysis_results": stats,
+        "run_notes": list(stats.get("assumptions") or []),
+        "status": "analysed",
     }
