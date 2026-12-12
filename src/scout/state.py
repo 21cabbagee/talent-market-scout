@@ -37,6 +37,7 @@ class ScoutState(TypedDict, total=False):
     raw_save_dir: Optional[str]
     batch_extractions: Annotated[list[dict[str, Any]], _merge_batch_extractions]
     analysis_results: Optional[dict[str, Any]]
+    output_dir: Optional[str]
     brief: Optional[dict[str, Any]]
     run_notes: Annotated[list[str], operator.add]
     status: str

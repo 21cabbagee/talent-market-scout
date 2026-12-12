@@ -7,7 +7,39 @@ import scout.nodes as nodes_mod
 import scout.tools as tools_mod
 from scout.graph import build_graph
 from scout.nodes import ClarifiedFields
-from scout.schemas import BatchExtraction, ClarifyingDecision, SearchPlan
+from scout.schemas import (
+    BatchExtraction,
+    ClarifyingDecision,
+    HiringOutlook,
+    Insight,
+    MarketBrief,
+    Recommendations,
+    RunNotes,
+    SearchPlan,
+)
+
+
+def _grounded_brief(role: str, location: str, count: int = 5) -> MarketBrief:
+    return MarketBrief(
+        role=role,
+        location=location,
+        summary=f"Observed {count} active {role} postings in {location}.",
+        insights=[
+            Insight(
+                finding=f"Captured {count} active postings for {role} in {location}.",
+                confidence="Low",
+                supporting_postings=count,
+            )
+        ],
+        recommendations=Recommendations(
+            suggested_job_title=role,
+            salary_band="Not disclosed",
+            top_skills_to_lead_with=[],
+        ),
+        hiring_outlook=HiringOutlook.HARD_TO_FILL,
+        outlook_reason=f"{count} active postings found in {location}.",
+        run_notes=RunNotes(postings_analysed=count, assumptions_made=[]),
+    )
 
 
 class _FakeToolLLM:
@@ -79,6 +111,8 @@ def test_clear_request_skips_pause(monkeypatch):
             )
         if schema is BatchExtraction:
             return BatchExtraction(extractions=[])
+        if schema is MarketBrief:
+            return _grounded_brief("Data Analyst", "Bangalore", 5)
         raise AssertionError(f"Unexpected schema {schema}")
 
     monkeypatch.setattr(nodes_mod, "_invoke_structured_with_fallback", fake_structured)
@@ -92,7 +126,7 @@ def test_clear_request_skips_pause(monkeypatch):
     assert result["role"] == "Data Analyst"
     assert result["location"] == "Bangalore"
     assert result["clarifying_questions"] == []
-    assert result["status"] == "analysed"
+    assert result["status"] == "completed"
 
 
 def test_ambiguous_request_pauses_and_resumes_with_command(monkeypatch):
@@ -125,6 +159,8 @@ def test_ambiguous_request_pauses_and_resumes_with_command(monkeypatch):
             )
         if schema is BatchExtraction:
             return BatchExtraction(extractions=[])
+        if schema is MarketBrief:
+            return _grounded_brief("Backend Software Engineer", "Austin, Texas", 5)
         raise AssertionError(f"Unexpected schema {schema}")
 
     monkeypatch.setattr(nodes_mod, "_invoke_structured_with_fallback", fake_structured)
@@ -149,7 +185,7 @@ def test_ambiguous_request_pauses_and_resumes_with_command(monkeypatch):
     assert resumed_out["role"] == "Backend Software Engineer"
     assert resumed_out["location"] == "Austin, Texas"
     assert resumed_out["currency"] == "USD"
-    assert resumed_out["status"] == "analysed"
+    assert resumed_out["status"] == "completed"
     assert any("Clarification answers received" in note for note in resumed_out["run_notes"])
 
 
@@ -179,6 +215,8 @@ def test_vague_answer_is_logged_and_does_not_re_ask(monkeypatch):
             )
         if schema is BatchExtraction:
             return BatchExtraction(extractions=[])
+        if schema is MarketBrief:
+            return _grounded_brief("Software Engineer", "Texas", 5)
         raise AssertionError(f"Unexpected schema {schema}")
 
     monkeypatch.setattr(nodes_mod, "_invoke_structured_with_fallback", fake_structured)

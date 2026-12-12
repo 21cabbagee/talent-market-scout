@@ -6,7 +6,39 @@ import scout.graph as graph_mod
 import scout.nodes as nodes_mod
 import scout.tools as tools_mod
 from scout.graph import build_graph
-from scout.schemas import BatchExtraction, ClarifyingDecision, SearchPlan
+from scout.schemas import (
+    BatchExtraction,
+    ClarifyingDecision,
+    HiringOutlook,
+    Insight,
+    MarketBrief,
+    Recommendations,
+    RunNotes,
+    SearchPlan,
+)
+
+
+def _grounded_brief(role: str, location: str, count: int) -> MarketBrief:
+    return MarketBrief(
+        role=role,
+        location=location,
+        summary=f"Observed {count} active {role} postings in {location}.",
+        insights=[
+            Insight(
+                finding=f"Captured {count} active postings for {role} in {location}.",
+                confidence="Low",
+                supporting_postings=count,
+            )
+        ],
+        recommendations=Recommendations(
+            suggested_job_title=role,
+            salary_band="INR 800,000 - 1,200,000 / year",
+            top_skills_to_lead_with=[],
+        ),
+        hiring_outlook=HiringOutlook.HARD_TO_FILL,
+        outlook_reason=f"{count} active postings found in {location}.",
+        run_notes=RunNotes(postings_analysed=count, assumptions_made=[]),
+    )
 
 
 def _make_posting(job_id: str, title: str = "Data Analyst", company: str = "Acme", location: str = "Bangalore") -> dict:
@@ -45,6 +77,8 @@ def test_normal_fetch_and_dedupe_reaches_target_first_pass(monkeypatch):
             )
         if schema is BatchExtraction:
             return BatchExtraction(extractions=[])
+        if schema is MarketBrief:
+            return _grounded_brief("Data Analyst", "Bangalore", 5)
         raise AssertionError(f"Unexpected schema {schema}")
 
     class FakeLLM:
@@ -104,7 +138,7 @@ def test_normal_fetch_and_dedupe_reaches_target_first_pass(monkeypatch):
     )
 
     assert result["fetch_attempts"] == 0
-    assert result["status"] == "analysed"
+    assert result["status"] == "completed"
     assert len(result["postings"]) == 5
     assert [p["id"] for p in result["postings"]] == ["1", "2", "3", "4", "5"]
     assert len(recorded_calls) == 2
@@ -130,6 +164,8 @@ def test_niche_request_caps_tool_calls_and_broaden_retries(monkeypatch):
             )
         if schema is BatchExtraction:
             return BatchExtraction(extractions=[])
+        if schema is MarketBrief:
+            return _grounded_brief("Quantum Cryptography Specialist", "India", 6)
         raise AssertionError(f"Unexpected schema {schema}")
 
     class OverEagerLLM:
@@ -193,7 +229,7 @@ def test_niche_request_caps_tool_calls_and_broaden_retries(monkeypatch):
     )
 
     assert result["fetch_attempts"] == 2
-    assert result["status"] == "analysed"
+    assert result["status"] == "completed"
     assert len(result["postings"]) == 6
     assert calls_per_round == [4, 4, 4]
     assert round_snapshots == [

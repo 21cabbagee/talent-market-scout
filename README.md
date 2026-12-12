@@ -42,6 +42,21 @@ Each object in the `results` array provides the following fields consumed by `no
 | `salary_is_predicted` | `"0"` \| `"1"` | String flag parsed to boolean (`true` if `"1"`). |
 | `redirect_url` | `string` | Direct URL to the Adzuna job listing. |
 
+## Confidence Thresholds & Analytical Caveats
+
+### Confidence Tiers (`src/scout/brief.py`)
+
+| Confidence | Posting Sample Size | Justification |
+| --- | --- | --- |
+| `High` | `>= 30` postings | Strong sample size where median pay and top-skill frequencies stabilize against single-employer skew. |
+| `Medium` | `10` to `29` postings | Directional evidence suitable for benchmarking, presented with a sample-size caveat. |
+| `Low` | `< 10` postings | Thin evidence; directional signal only. |
+
+### Methodology Limitations
+
+- **Demand-only signal:** Job postings measure active employer demand, not the size or availability of the candidate supply pool.
+- **Predicted salaries excluded:** Adzuna postings marked `salary_is_predicted=True` or missing either salary bound are excluded from compensation percentiles.
+
 ## Setup & Tests
 
 ```bash

@@ -18,6 +18,7 @@ from scout.nodes import (
     route_after_clarity,
     route_after_dedupe,
     route_to_batches,
+    write_brief_node,
 )
 from scout.state import ScoutState
 
@@ -37,6 +38,7 @@ def build_graph(checkpointer=None):
     builder.add_node("prepare_analysis", prepare_analysis_node)
     builder.add_node("extract_batch", extract_batch_node)
     builder.add_node("aggregate_analysis", aggregate_analysis_node)
+    builder.add_node("write_brief", write_brief_node)
 
     builder.add_edge(START, "intake")
     builder.add_edge("intake", "check_clarity")
@@ -67,7 +69,8 @@ def build_graph(checkpointer=None):
         ["extract_batch", "aggregate_analysis"],
     )
     builder.add_edge("extract_batch", "aggregate_analysis")
-    builder.add_edge("aggregate_analysis", END)
+    builder.add_edge("aggregate_analysis", "write_brief")
+    builder.add_edge("write_brief", END)
 
     memory = checkpointer if checkpointer is not None else MemorySaver()
     return builder.compile(checkpointer=memory)

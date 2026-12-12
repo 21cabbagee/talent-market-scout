@@ -1,5 +1,7 @@
 """LangGraph nodes and routing functions for the Talent Market Scout Agent."""
 
+import json
+from pathlib import Path
 from typing import Any, Literal
 
 from langchain_core.messages import HumanMessage, SystemMessage
@@ -8,6 +10,7 @@ from langgraph.types import Send, interrupt
 from pydantic import BaseModel, Field
 
 from scout.analysis import chunk_postings, compute_market_stats, extract_batch_entities
+from scout.brief import generate_market_brief
 from scout.config import settings
 from scout.schemas import ClarifyingDecision, SearchPlan
 from scout.state import ScoutState
@@ -59,6 +62,9 @@ def _invoke_structured_with_fallback(schema: type[BaseModel], messages: list[Any
             return fallback_llm.invoke(retry_messages)
 
 
+_ORIGINAL_INVOKE_STRUCTURED = _invoke_structured_with_fallback
+
+
 def intake_node(state: ScoutState) -> dict[str, Any]:
     """Copy raw hiring request into state and initialize clean run defaults."""
     raw = (state.get("raw_request") or "").strip()
@@ -75,6 +81,7 @@ def intake_node(state: ScoutState) -> dict[str, Any]:
         "fetch_attempts": int(state.get("fetch_attempts", 0)),
         "save_raw": bool(state.get("save_raw", False)),
         "raw_save_dir": state.get("raw_save_dir"),
+        "output_dir": state.get("output_dir"),
         "status": "intake",
     }
 
@@ -521,4 +528,31 @@ def aggregate_analysis_node(state: ScoutState) -> dict[str, Any]:
         "analysis_results": stats,
         "run_notes": list(stats.get("assumptions") or []),
         "status": "analysed",
+    }
+
+
+def write_brief_node(state: ScoutState) -> dict[str, Any]:
+    """Generate grounded MarketBrief, validate numeric grounding, and export artifacts if output_dir set."""
+    invoke_fn = (
+        None
+        if _invoke_structured_with_fallback is _ORIGINAL_INVOKE_STRUCTURED
+        else _invoke_structured_with_fallback
+    )
+    brief, markdown_text, extra_notes = generate_market_brief(state, invoke_fn=invoke_fn)
+    brief_dict = brief.model_dump(mode="json")
+
+    output_dir = state.get("output_dir")
+    if output_dir:
+        out_path = Path(str(output_dir))
+        out_path.mkdir(parents=True, exist_ok=True)
+        (out_path / "brief.json").write_text(
+            json.dumps(brief_dict, indent=2),
+            encoding="utf-8",
+        )
+        (out_path / "brief.md").write_text(markdown_text, encoding="utf-8")
+
+    return {
+        "brief": brief_dict,
+        "run_notes": extra_notes,
+        "status": "completed",
     }

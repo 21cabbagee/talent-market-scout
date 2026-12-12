@@ -18,7 +18,12 @@ from scout.graph import build_graph
 from scout.schemas import (
     BatchExtraction,
     ClarifyingDecision,
+    HiringOutlook,
+    Insight,
+    MarketBrief,
     PostingExtraction,
+    Recommendations,
+    RunNotes,
     SearchPlan,
 )
 
@@ -241,6 +246,27 @@ def test_250_postings_splits_into_5_batches_and_dispatches_send_api(monkeypatch)
                     for r in rows
                 ]
             )
+        if schema is MarketBrief:
+            return MarketBrief(
+                role="Backend Engineer",
+                location="Bangalore",
+                summary="Observed 250 active Backend Engineer postings in Bangalore.",
+                insights=[
+                    Insight(
+                        finding="PostgreSQL appears in 250 of 250 postings (100.0%).",
+                        confidence="High",
+                        supporting_postings=250,
+                    )
+                ],
+                recommendations=Recommendations(
+                    suggested_job_title="Backend Engineer",
+                    salary_band="INR 1,000,000 - 1,400,000 / year",
+                    top_skills_to_lead_with=["PostgreSQL", "Python"],
+                ),
+                hiring_outlook=HiringOutlook.COMPETITIVE,
+                outlook_reason="250 active postings observed in Bangalore.",
+                run_notes=RunNotes(postings_analysed=250, assumptions_made=[]),
+            )
         raise AssertionError(f"Unexpected schema {schema}")
 
     class FakeLLM:
@@ -270,7 +296,7 @@ def test_250_postings_splits_into_5_batches_and_dispatches_send_api(monkeypatch)
     )
 
     assert sorted(batch_call_sizes) == [50, 50, 50, 50, 50]
-    assert result["status"] == "analysed"
+    assert result["status"] == "completed"
     assert len(result["batch_extractions"]) == 250
     assert result["analysis_results"]["total_postings"] == 250
     assert result["analysis_results"]["top_skills"][0] == {
