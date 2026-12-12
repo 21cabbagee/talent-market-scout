@@ -28,6 +28,32 @@ flowchart TD
     store -.-> apply_answers
 ```
 
+## State Schema (`ScoutState` in `src/scout/state.py`)
+
+| Field | Type / Reducer | Purpose |
+| --- | --- | --- |
+| `raw_request` | `str` | Original hiring request entered by the user. |
+| `user_id` | `Optional[str]` | Identifier for `InMemoryStore` currency preferences (`"default_user"` if omitted). |
+| `role` | `Optional[str]` | Resolved job role / engineering specialization. |
+| `location` | `Optional[str]` | Target city, metro, or region for job search. |
+| `seniority` | `Optional[str]` | Extracted seniority level if specified (e.g., `"Senior"`). |
+| `work_mode` | `Optional[str]` | Extracted work mode (`remote`, `hybrid`, `on-site`) if specified. |
+| `currency` | `str` | Reporting currency code (defaults to `"INR"` or loaded from `InMemoryStore`). |
+| `clarifying_questions` | `list[str]` | 1–3 targeted questions emitted when the request is ambiguous. |
+| `clarification_answers` | `Optional[Any]` | Raw answer payload returned by `interrupt()` / `Command(resume=...)`. |
+| `clarification_done` | `bool` | Single-round guard preventing repeat clarification loops. |
+| `search_plan` | `Optional[dict[str, Any]]` | Structured `SearchPlan` (`title_variants`, `location`, `country_code`, `max_days_old`, `target_count`). |
+| `postings` | `Annotated[list[dict[str, Any]], _merge_postings]` | Accumulated normalized postings; replaced when an entry has `{"__reset__": True}`. |
+| `fetch_attempts` | `int` | Count of `broaden_search` retries executed (capped at `2`). |
+| `save_raw` | `bool` | Enables persisting raw Adzuna JSON snapshots to disk. |
+| `raw_save_dir` | `Optional[str]` | Optional override directory for raw Adzuna JSON snapshots. |
+| `batch_extractions` | `Annotated[list[dict[str, Any]], _merge_batch_extractions]` | Accumulated LLM entity/skill extractions across parallel `Send` batches (`__reset__`-capable). |
+| `analysis_results` | `Optional[dict[str, Any]]` | Deterministic Python market metrics (`total_postings`, `median_age_days`, `top_employers`, `compensation`, `top_skills`, `assumptions`). |
+| `output_dir` | `Optional[str]` | Optional output directory where `write_brief_node` writes `brief.json` and `brief.md`. |
+| `brief` | `Optional[dict[str, Any]]` | Final validated `MarketBrief` dictionary. |
+| `run_notes` | `Annotated[list[str], operator.add]` | Chronological audit log of clarity, retries, FX/hourly assumptions, and grounding fallbacks. |
+| `status` | `str` | Current lifecycle status (`intake`, `clear`, `needs_clarification`, `planned`, `fetched`, `deduped`, `broadened`, `analysing`, `analysed`, `completed`). |
+
 ## Two-Minute Setup
 
 ```bash
@@ -35,6 +61,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env
+export PYTHONPATH=src
 ```
 
 Fill in `.env` with your free-tier keys:
