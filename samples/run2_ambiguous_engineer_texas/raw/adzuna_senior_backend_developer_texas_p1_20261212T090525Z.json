@@ -1,0 +1,442 @@
+{
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "count": 13,
+  "mean": 137400,
+  "results": [
+    {
+      "company": {
+        "display_name": "Maximus Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Senior Backend Developer",
+      "salary_min": 123886.53,
+      "longitude": -98.45883,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Fort Sam Houston, Bexar County",
+        "area": [
+          "US",
+          "Texas",
+          "Bexar County",
+          "Fort Sam Houston"
+        ]
+      },
+      "latitude": 29.43937,
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.com/land/ad/5953335381?se=FDSOKgv28RGFFajqpMGljw&utm_medium=api&utm_source=0571a214&v=05FA620AEC5EB59075C6B86E44F9F6C640FFF14B",
+      "salary_max": 123886.53,
+      "salary_is_predicted": "1",
+      "description": "Description & Requirements The Senior Backend Developer provides subject matter proficiency for our USAF mission. This role is responsible for providing analytical skills to support process improvement, specialized studies, and definition of requirements. Shall perform engineering tasks for back-end design and development efforts including, but not limited to, developing back-end architectures to support current and new system capabilities and integrations, RESTful API development and modificat\u2026",
+      "created": "2026-11-04T13:09:16Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "id": "5953335381",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1MzMzNTM4MSIsInMiOiJGRFNPS2d2MjhSR0ZGYWpxcE1HbGp3In0.7CDx4FQwh6dYN4Rpybigkom-UFGMfwqmsLqquSPJ68s"
+    },
+    {
+      "created": "2026-12-10T20:19:05Z",
+      "description": "The Senior Backend Developer provides subject matter proficiency for our USAF mission. This role is responsible for providing analytical skills to support process improvement, specialized studies, and definition of requirements. Shall perform engineering tasks for back-end design and development efforts including, but not limited to, developing back-end architectures to support current and new system capabilities and integrations, RESTful API development and modification, database management, a\u2026",
+      "salary_is_predicted": "0",
+      "salary_max": 165000,
+      "redirect_url": "https://www.adzuna.com/details/5998797002?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRkRTT0tndjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk4Nzk3MDAyIn0.kbkwuBjUDdO3J_wcMBKmpvNFEvZQK7UmS8FsZ3OHz1M",
+      "id": "5998797002",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "longitude": -98.53556,
+      "salary_min": 135000,
+      "title": "Senior Backend Developer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Maximus"
+      },
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 29.47335,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Bexar County",
+          "San Antonio"
+        ],
+        "display_name": "San Antonio, Bexar County"
+      }
+    },
+    {
+      "company": {
+        "display_name": "InfoVision, Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.com/land/ad/5996473625?se=FDSOKgv28RGFFajqpMGljw&utm_medium=api&utm_source=0571a214&v=0C536503BFF7E7CA757216E6EE08C6379BBC1A50",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Senior Java Backend Developer \u2014 AI/LLM Capabilities",
+      "salary_max": 155173.5,
+      "description": "Role: Senior Java Backend Developer \u2014 AI/LLM Capabilities Location: Dallas, TX / New Jersey Type: Long-Term Contract Looking for a Senior Java Backend Developer with strong AI engineering capabilities to build and deploy enterprise-grade microservices and intelligent agent workflows integrated into production systems. Must-Haves: Extensive experience with Spring Boot and Spring Cloud \u2014 architecting and deploying scalable microservices Strong RESTful and gRPC API design and development Expert-le\u2026",
+      "salary_is_predicted": "1",
+      "salary_min": 155173.5,
+      "longitude": -96.765058,
+      "created": "2026-12-09T15:37:50Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "id": "5996473625",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Highland Park"
+        ],
+        "display_name": "Highland Park, Dallas",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "latitude": 32.760168,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRkRTT0tndjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk2NDczNjI1In0.wQiimx7D4pphBgkPShz9QzVwvz5t6ITaUZ3MkbOHnb8"
+    },
+    {
+      "latitude": 32.760168,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjU3NzE3NCIsInMiOiJGRFNPS2d2MjhSR0ZGYWpxcE1HbGp3In0.n15lS1OE9pUgs16Gm8J5CjIETQRQjcVDe9l_Yx1cQiQ",
+      "id": "5996577174",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Highland Park"
+        ],
+        "display_name": "Highland Park, Dallas",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 156017.67,
+      "salary_is_predicted": "1",
+      "description": "Senior Java Backend Developer \u2014 AI/LLM Capabilities Dallas, TX / New Jersey Long-Term Contract Looking for a Senior Java Backend Developer with strong AI engineering capabilities to build and deploy enterprise-grade microservices and intelligent agent workflows integrated into production systems. Must-Haves: Extensive experience with Spring Boot and Spring Cloud \u2014 architecting and deploying scalable microservices Strong RESTful and gRPC API design and development Expert-level Python with hands-\u2026",
+      "created": "2026-12-09T17:37:56Z",
+      "longitude": -96.765058,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "InfoVision, Inc."
+      },
+      "redirect_url": "https://www.adzuna.com/land/ad/5996577174?se=FDSOKgv28RGFFajqpMGljw&utm_medium=api&utm_source=0571a214&v=D262F1272A5A7CBB362AA18898F45B9C9EF9BF0C",
+      "salary_max": 156017.67,
+      "title": "Senior Java Backend Developer \u2014 AI/LLM Exp"
+    },
+    {
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "id": "5964933263",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Village of The Hills"
+        ],
+        "display_name": "Village of The Hills, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "latitude": 30.325478,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRkRTT0tndjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTY0OTMzMjYzIn0.pyFsCLcOzw4MrnLhxR5onsVa0eVVaLLRy3X-Wf-Di8s",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Siritech Solutions Corp"
+      },
+      "redirect_url": "https://www.adzuna.com/details/5964933263?utm_medium=api&utm_source=0571a214",
+      "salary_max": 130516.99,
+      "title": "Senior Java Backend Developer",
+      "salary_min": 130516.99,
+      "salary_is_predicted": "1",
+      "description": "Description: The Senior Java Backend Developer will design, develop, test, document, and maintain secure, scalable enterprise backend applications, RESTful web services, and system integrations. The ideal candidate will have 8%2B years of hands-on experience with Java, Spring, microservices, REST APIs, OAuth 2.0, JWT, Oracle SQL, Hibernate, and JPA. The position focuses on building reliable backend interfaces, optimizing high-volume data-processing pipelines, improving API performance, and supp\u2026",
+      "created": "2026-11-13T14:44:10Z",
+      "longitude": -97.958803
+    },
+    {
+      "salary_max": 132589.53,
+      "redirect_url": "https://www.adzuna.com/details/5971571987?utm_medium=api&utm_source=0571a214",
+      "created": "2026-11-19T07:09:14Z",
+      "salary_is_predicted": "1",
+      "description": "Job Summary: We're looking for a Senior Software Developer - Backend, who is curious, ambitious, and eager to make an impact. You'll join a team building cloud-native systems that power our global operations, and you'll have the opportunity to shape how we evolve our platform. Our stack is .NET based, but we care more about your engineering fundamentals and your drive to learn than checking boxes on specific technologies. If you've built great things in Java, Go, Python, Node, or any other stac\u2026",
+      "id": "5971571987",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk3MTU3MTk4NyIsInMiOiJGRFNPS2d2MjhSR0ZGYWpxcE1HbGp3In0.FUqdZr-Q86KRW199G-XO_a6cljf5Et0diY8_KGv_QG4",
+      "title": "Senior Software Developer - Backend",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "XPEL"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "longitude": -98.522671,
+      "salary_min": 132589.53,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Bexar County",
+          "San Antonio"
+        ],
+        "display_name": "San Antonio, Bexar County"
+      },
+      "contract_time": "full_time",
+      "latitude": 29.46357
+    },
+    {
+      "longitude": -96.765058,
+      "created": "2026-12-07T11:25:22Z",
+      "description": "Title: Senior Backend Developer Location: Dallas, TX Duration: Contract Description: Must Have Skills: Job Details: Skills and attributes for success Foundational knowledge of building server-side services, APIs, and integrations using Java, Spring, Spring Boot, and RESTful web services, with support from experienced colleagues. Foundational knowledge of microservices concepts and messaging or event streaming platforms such as Kafka or JMS. Foundational knowledge of relational and NoSQL databas\u2026",
+      "salary_is_predicted": "1",
+      "salary_min": 121827.05,
+      "title": "Java backend Developer",
+      "salary_max": 121827.05,
+      "redirect_url": "https://www.adzuna.com/land/ad/5993506328?se=FDSOKgv28RGFFajqpMGljw&utm_medium=api&utm_source=0571a214&v=CE58855D3771AC28C79B5091D671343498A2B948",
+      "company": {
+        "display_name": "Galent",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRkRTT0tndjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTkzNTA2MzI4In0.efQNt9eGTRarxPv39tuHGA7HWqNkGI0UgxZW1DC4zKQ",
+      "latitude": 32.760168,
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Highland Park"
+        ],
+        "display_name": "Highland Park, Dallas",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5993506328"
+    },
+    {
+      "salary_min": 118189.68,
+      "salary_is_predicted": "1",
+      "description": "Job Title: Senior .NET Backend Developer Experience: 9 Years Location: Dallas,TX. Job Summary Value Technology Inc. is seeking an experienced Senior .NET Backend Developer with 9 years of enterprise technology experience in application development, backend engineering, microservices, API development, and distributed systems. The ideal candidate will have strong expertise in C#, .NET, .NET Core, backend development, event-driven architecture, cloud platforms, containerization, and DevOps practic\u2026",
+      "created": "2026-12-04T15:18:05Z",
+      "longitude": -96.765058,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Value Technology Inc",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.com/land/ad/5989978123?se=FDSOKgv28RGFFajqpMGljw&utm_medium=api&utm_source=0571a214&v=5BFBFC0BD4977ADD4D95D90FEE58BB140C03AB8C",
+      "salary_max": 118189.68,
+      "title": ".NET Developer",
+      "latitude": 32.760168,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRkRTT0tndjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTg5OTc4MTIzIn0.g4_K2FWhcd6T8JvcpqMUvVX_eMXx7X7mMGwCiHCfmG8",
+      "id": "5989978123",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Highland Park, Dallas",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Highland Park"
+        ]
+      }
+    },
+    {
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5942769288",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Plano"
+        ],
+        "display_name": "Plano, Collin County"
+      },
+      "latitude": 33.060381,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRkRTT0tndjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTQyNzY5Mjg4In0.04R-Xtc_zUegoxcn60g71FNnQcE0IDlecn9pkXkgTXc",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.com/details/5942769288?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Valitana LLC"
+      },
+      "salary_max": 114895.6,
+      "title": "Senior Full Stack Developer (Backend Focused)",
+      "salary_min": 114895.6,
+      "description": "About Valitana Valitana is a rapidly growing FinTech company delivering cutting-edge SaaS solutions to institutional investors. Founded in 2017, our platform provides advanced financial analytics, trade flow insights, and portfolio management tools that empower our clients to make faster and more informed decisions while improving operational efficiency. Valitana was awarded the 2026 Deal Catalyst CLO Award for Best CLO & Technology Provider \u2013 Innovation and serves approximately 100 institution\u2026",
+      "salary_is_predicted": "1",
+      "created": "2026-10-26T17:45:01Z",
+      "longitude": -96.733343
+    },
+    {
+      "salary_min": 97720.74,
+      "salary_is_predicted": "1",
+      "description": "Job Title: Senior Java Developer / Java Backend Engineer Experience: 10 Years Job Type: Full-Time Location: Westlake, TX - Onsite Job Summary We are seeking an experienced Senior Java Backend Developer with strong expertise in Java, Spring Boot, Spring MVC, Spring Core, and RESTful API development. The ideal candidate will have hands-on experience designing and developing scalable, secure, and high-performance backend applications, with a strong understanding of domain-driven API design, cloud \u2026",
+      "created": "2026-12-09T13:35:55Z",
+      "longitude": -97.195014,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.com/land/ad/5996371083?se=FDSOKgv28RGFFajqpMGljw&utm_medium=api&utm_source=0571a214&v=064773BA1E95C9E841E7A5710E16E35E784C8C54",
+      "company": {
+        "display_name": "Acnovate Corporation",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_max": 97720.74,
+      "title": "Java Backend Engineer - Westlake, TX",
+      "latitude": 32.991235,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRkRTT0tndjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk2MzcxMDgzIn0.f6GZ9vuSi5xkzeN318n92aHhjMpIHAF585m8gFyNru8",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "id": "5996371083",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Denton County",
+          "Westlake"
+        ],
+        "display_name": "Westlake, Denton County"
+      }
+    },
+    {
+      "contract_type": "contract",
+      "contract_time": "full_time",
+      "latitude": 32.993377,
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Denton County",
+          "Roanoke"
+        ],
+        "display_name": "Roanoke, Denton County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "longitude": -97.224395,
+      "salary_min": 114400,
+      "title": "Python Developer",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Pyramid, Inc"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRkRTT0tndjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTUxNjcyODM3In0.x-Qr4ZD0A8AhphoBuadCrjNGZgazya2nM3YS1ocmO10",
+      "id": "5951672837",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-11-03T07:27:30Z",
+      "salary_is_predicted": "0",
+      "description": "Immediate need for a talented Python Developer . This is a 06 Months Contract opportunity with long-term potential and is located in Westlake, TX(Hybrid) . Please review the job description below and contact me ASAP if you are interested. Job ID:26-34188 Pay Range: $55 - $65/hour. Employee benefits include, but are not limited to, health insurance (medical, dental, vision), 401(k) plan, and paid sick leave (depending on work location). Key Responsibilities: Design, develop, and implement comple\u2026",
+      "salary_max": 135200,
+      "redirect_url": "https://www.adzuna.com/details/5951672837?utm_medium=api&utm_source=0571a214"
+    },
+    {
+      "salary_is_predicted": "1",
+      "description": "We are looking for a Senior SAP CAP Developer to join our team and take ownership of designing, building, and delivering high-quality backend solutions. The ideal candidate brings deep expertise in the SAP CAP programming model and Java, along with a strong commitment to engineering excellence, test automation, and timely delivery. Req.1113262541 Responsibilities  Lead the end-to-end delivery of application features, ensuring full compliance with functional specifications, SAP product standards\u2026",
+      "salary_min": 80819.57,
+      "longitude": -97.764294,
+      "created": "2026-11-11T11:45:15Z",
+      "company": {
+        "display_name": "EPAM Systems",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.com/details/5961882723?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Senior SAP CAP Developer",
+      "salary_max": 80819.57,
+      "latitude": 30.291229,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRkRTT0tndjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTYxODgyNzIzIn0.q3zZtKAk0tIDUD7K0eYSALeiTkKDFpaU3j7YApvFhew",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "id": "5961882723",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ]
+      }
+    },
+    {
+      "latitude": 30.291229,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4ODI3MzQ0OSIsInMiOiJGRFNPS2d2MjhSR0ZGYWpxcE1HbGp3In0.z15BUnL7wmKsxx3QeafjAIq5WdBQ6kQaZqnInHTRNqE",
+      "id": "5988273449",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ]
+      },
+      "salary_is_predicted": "1",
+      "description": "United States Suitability/Public Trust Fully remote Information Technology Overview GovCIO is seeking a mid- to senior-level Ruby on Rails Backend Developer to build, enhance, and maintain backend services for VA.gov. This is a hands-on individual contributor role focused on Ruby/Rails development, API integration, testing, reliability, and support. You will work within established technical direction and collaborate with cross-functional teammates to deliver secure, maintainable solutions. Thi\u2026",
+      "salary_min": 126804.58,
+      "longitude": -97.764294,
+      "created": "2026-12-03T11:43:39Z",
+      "redirect_url": "https://www.adzuna.com/details/5988273449?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "display_name": "GovCIO",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Mid Level Ruby on Rails Backend Developer (Remote)",
+      "salary_max": 126804.58
+    }
+  ]
+}

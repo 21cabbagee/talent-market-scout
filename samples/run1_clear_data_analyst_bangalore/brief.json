@@ -1,0 +1,55 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The Bangalore market for Data Analysts demonstrates active hiring demand with 162 total job postings and a fresh median posting age of 9.2 days. Employer demand is led by technology and enterprise organizations such as Amazon, with Business Intelligence and Power BI emerging as top required competencies. Only 9.9% of postings disclose compensation, revealing an annual median benchmark of INR 1,425,000.",
+  "insights": [
+    {
+      "finding": "Hiring velocity is rapid across the market, with 162 active postings exhibiting a median posting age of 9.2 days.",
+      "confidence": "High",
+      "supporting_postings": 162
+    },
+    {
+      "finding": "Salary transparency remains low with only 16 postings (9.9%) disclosing pay, where annual compensation ranges from INR 600,000 (P25) to INR 2,000,000 (P75) with a median of INR 1,425,000.",
+      "confidence": "Medium",
+      "supporting_postings": 16
+    },
+    {
+      "finding": "Business Intelligence and Power BI are the most requested skills, each appearing in 12 postings (7.4% share).",
+      "confidence": "Medium",
+      "supporting_postings": 12
+    },
+    {
+      "finding": "Amazon is the primary employer driving demand, accounting for 10 postings, followed by Brillio, Eurofins, and TE Connectivity with 4 postings each.",
+      "confidence": "Medium",
+      "supporting_postings": 10
+    },
+    {
+      "finding": "Core database querying demand includes SQL, which is explicitly cited in 9 postings (5.6% share).",
+      "confidence": "Low",
+      "supporting_postings": 9
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "INR 600,000 - 2,000,000 / year (median INR 1,425,000)",
+    "top_skills_to_lead_with": [
+      "Business Intelligence",
+      "Power BI",
+      "AI",
+      "Analytics",
+      "Data Science"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Demand is competitive across Bangalore with 162 active postings and a median posting age of 9.2 days.",
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analysed": 162,
+    "assumptions_made": [
+      "Adzuna predicted salaries (salary_is_predicted=True) were treated as not disclosed and excluded from compensation statistics.",
+      "Hourly salaries (salary_period='hour') were annualized using 2,000 hours/year.",
+      "Confidence thresholds: High (>= 30 postings) stabilizes skill and salary distributions against single-employer skew; Medium (10-29 postings) is directional with sample-size caveats; Low (< 10 postings) reflects thin evidence."
+    ]
+  }
+}

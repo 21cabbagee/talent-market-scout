@@ -1,0 +1,15 @@
+=== Talent Market Scout — Run 1 (Clear Request) ===
+Input: Data Analyst, Bangalore
+Questions asked: none
+Status: completed
+Role: Data Analyst
+Location: Bangalore
+Currency: INR
+Fetch attempts: 0
+Postings analysed: 162
+Hiring outlook: Competitive
+Raw files saved: adzuna_bi_analyst_bangalore_p1_20261212T090243Z.json, adzuna_business_data_analyst_bangalore_p1_20261212T090240Z.json, adzuna_data_analyst_bangalore_p1_20261212T090234Z.json, adzuna_product_analyst_bangalore_p1_20261212T090247Z.json
+
+Run notes:
+- Adzuna predicted salaries (salary_is_predicted=True) were treated as not disclosed and excluded from compensation statistics.
+- Hourly salaries (salary_period='hour') were annualized using 2,000 hours/year.

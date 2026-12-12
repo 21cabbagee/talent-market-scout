@@ -1,0 +1,1180 @@
+{
+  "results": [
+    {
+      "created": "2026-11-30T22:48:48Z",
+      "salary_min": 165202.75,
+      "title": "Senior Backend Engineer - Databases Tempo",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever \u2026",
+      "contract_time": "full_time",
+      "longitude": -95.4359,
+      "company": {
+        "display_name": "Grafana Labs",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5983861458",
+      "salary_is_predicted": "1",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Trammells, Harris County",
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Trammells"
+        ]
+      },
+      "redirect_url": "https://www.adzuna.com/land/ad/5983861458?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=5F36D2F1A4E0CF8CA8782100879BDB26438A5CF1",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTgzODYxNDU4In0.np2mC7M_lApI5Zi8WcYTcEQIqsGCBP0cWNUN4SIjrTQ",
+      "salary_max": 165202.75,
+      "latitude": 29.6403
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "1",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "display_name": "Bee Cave, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5983861150",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "display_name": "Grafana Labs",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4Mzg2MTE1MCIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.KiG-s7tBL7-b81jtydcW0D6r0dXMVW-GNk-7Tuq8_v8",
+      "redirect_url": "https://www.adzuna.com/land/ad/5983861150?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=6567C0031DA4BC4D656C7040EFB983D27F853A42",
+      "latitude": 30.320233,
+      "salary_max": 150950.38,
+      "created": "2026-11-30T22:48:25Z",
+      "title": "Senior Backend Engineer - Databases - Analytics",
+      "salary_min": 150950.38,
+      "contract_time": "full_time",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever \u2026",
+      "longitude": -97.865683
+    },
+    {
+      "contract_time": "full_time",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever \u2026",
+      "longitude": -97.865683,
+      "created": "2026-11-30T22:48:48Z",
+      "title": "Senior Backend Engineer - Databases Tempo",
+      "salary_min": 149645.03,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4Mzg2MTQ2NSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.fP81hI3RHieiPh0-kBo9-KnYVB21w-LrEt5saCvHWzs",
+      "redirect_url": "https://www.adzuna.com/land/ad/5983861465?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=CD3D75330FCD7769A24F86D28B73E60E2E035730",
+      "latitude": 30.320233,
+      "salary_max": 149645.03,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "display_name": "Bee Cave, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ]
+      },
+      "salary_is_predicted": "1",
+      "id": "5983861465",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "display_name": "Grafana Labs",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      }
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Highland Park"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Highland Park, Dallas"
+      },
+      "salary_is_predicted": "1",
+      "id": "5983862035",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Grafana Labs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4Mzg2MjAzNSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.Gu9GclwI4LAtk3bsVOwmYR6J_pd88SAr76N9YOxffBQ",
+      "redirect_url": "https://www.adzuna.com/land/ad/5983862035?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=7465D4BDA08E7EBD5974A27615E7907FB3814205",
+      "latitude": 32.760168,
+      "salary_max": 159234.95,
+      "created": "2026-11-30T22:49:40Z",
+      "title": "Senior Backend Engineer - Databases Tempo",
+      "salary_min": 159234.95,
+      "contract_time": "full_time",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever \u2026",
+      "longitude": -96.765058
+    },
+    {
+      "salary_max": 160624.1,
+      "latitude": 32.760168,
+      "redirect_url": "https://www.adzuna.com/land/ad/5983861473?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=2D09CD444B77FA4E1C2DAE337304C249958D8C20",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTgzODYxNDczIn0.90PByKBi9k7HmIi5t21zxZBa2ALdJ5tkgkqWofWSUnQ",
+      "id": "5983861473",
+      "salary_is_predicted": "1",
+      "location": {
+        "display_name": "Highland Park, Dallas",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Highland Park"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Grafana Labs"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "longitude": -96.765058,
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever \u2026",
+      "contract_time": "full_time",
+      "salary_min": 160624.1,
+      "title": "Senior Backend Engineer - Databases - Analytics",
+      "created": "2026-11-30T22:48:48Z"
+    },
+    {
+      "salary_max": 166643.81,
+      "latitude": 29.6403,
+      "redirect_url": "https://www.adzuna.com/land/ad/5983861136?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=612EBCEF843A6C74A3D0F295F2F78E6EC765387E",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTgzODYxMTM2In0.z64pcg96kvPYq4-nwPUS8gVGmMUu1op0BAvNeSDZKpk",
+      "company": {
+        "display_name": "Grafana Labs",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "id": "5983861136",
+      "location": {
+        "display_name": "Trammells, Harris County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Harris County",
+          "Trammells"
+        ]
+      },
+      "salary_is_predicted": "1",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "longitude": -95.4359,
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever \u2026",
+      "contract_time": "full_time",
+      "salary_min": 166643.81,
+      "title": "Senior Backend Engineer - Databases - Analytics",
+      "created": "2026-11-30T22:48:25Z"
+    },
+    {
+      "created": "2026-12-01T09:36:32Z",
+      "title": "Senior Backend Engineer",
+      "salary_min": 111608.57,
+      "contract_time": "full_time",
+      "description": "Build cloud-based technology powering live sports and streaming experiences. At TGI Sport, we develop technology that helps broadcasters, sports organisations and streaming platforms deliver content to audiences around the world. We're looking for a Senior Backend Engineer to work on our video streaming and content delivery technology, including Smartfeed, our platform that supports the distribution and management of digital video content across different devices and streaming services. Our Mis\u2026",
+      "longitude": -97.744386,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "1",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "id": "5984813620",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "display_name": "TGI Sport Holdings Pty Limited",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4NDgxMzYyMCIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.IzBvMq6sAEQewtKpExjVaSeihKMuPLCvZQ9V-Y6XM3o",
+      "redirect_url": "https://www.adzuna.com/details/5984813620?utm_medium=api&utm_source=0571a214",
+      "latitude": 30.272921,
+      "salary_max": 111608.57
+    },
+    {
+      "description": "Role Summary McAfee is seeking a Senior Backend Engineer to help design, build, and scale the backend services that power our security products and cloud platforms. In this role, you will be responsible for developing high-performance microservices, APIs, and distributed systems using Golang and Python, while collaborating closely with product, platform, and security engineering teams. The ideal candidate is passionate about building reliable, scalable systems, has strong cloud-native developme\u2026",
+      "longitude": -96.820606,
+      "redirect_url": "https://www.adzuna.com/details/5944673574?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTQ0NjczNTc0In0.Cf7amtjAYVHRwoTime1o5g5-BPsk3XAHsn46JqU902A",
+      "salary_max": 267029.72,
+      "latitude": 33.138834,
+      "company": {
+        "display_name": "McAfee, Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-10-28T11:53:49Z",
+      "id": "5944673574",
+      "salary_min": 267029.72,
+      "salary_is_predicted": "1",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Frisco"
+        ],
+        "display_name": "Frisco, Collin County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "title": "Senior Backend Engineer (Golang & Python)"
+    },
+    {
+      "latitude": 30.272921,
+      "salary_max": 200000,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTc1ODUyMjQwIn0.9lXKJFkCYHRrxCQXh_wEbn0XDiAcl-RfZe07Uug8v6w",
+      "redirect_url": "https://www.adzuna.com/details/5975852240?utm_medium=api&utm_source=0571a214",
+      "salary_is_predicted": "0",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "id": "5975852240",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Halcyon"
+      },
+      "longitude": -97.744386,
+      "contract_time": "full_time",
+      "description": "What we do: Halcyon is the industry\u2019s first dedicated, adaptive security platform that combines multiple proprietary advanced prevention engines along with AI models focused specifically on stopping ransomware. Who we are: Halcyon was formed in 2021 by a team of cyber industry veterans after battling the scourge of ransomware (and advanced threats) for years at some of the largest global security vendors. Comprised of leaders from Cylance (now Blackberry), Accuvant (now Optiv), Fireye and ISS X\u2026",
+      "title": "Senior Backend Cloud Engineer",
+      "salary_min": 140000,
+      "created": "2026-11-23T01:39:46Z"
+    },
+    {
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "company": {
+        "display_name": "RealWork Jobs",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_is_predicted": "1",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "id": "5952734098",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "latitude": 30.272921,
+      "salary_max": 98066.08,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1MjczNDA5OCIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.G2TZeF8pNOWqZWgA1LDtT7GrXjkujB1yff0YeuY5aew",
+      "redirect_url": "https://www.adzuna.com/details/5952734098?utm_medium=api&utm_source=0571a214",
+      "title": "Senior Backend Software Engineer",
+      "salary_min": 98066.08,
+      "created": "2026-11-04T02:03:54Z",
+      "longitude": -97.744386,
+      "contract_time": "full_time",
+      "description": "The Role: We're looking for a Senior Backend Software Engineer to join our small but growing engineering team. A great candidate will be able to demonstrate competency in Backend development, and will be at ease maintaining a Fastify  Mongo backend, working with ORMs and designing REST/RPC APIs. You\u2019re a communicator who works with stakeholders to refine scope ruthlessly and works with other engineers to maintain a high accountability and quality bar. This role presents an opportunity to be han\u2026"
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/details/5952420224?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1MjQyMDIyNCIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.2CywUjLwKw-m9UGsRDwh018_d0OJwDW5-kRIxPSFnhU",
+      "salary_max": 107343.56,
+      "latitude": 30.321188,
+      "description": "Join Our Team at RealWork We\u2019re RealWork , a team of builders and problem-solvers based in Austin, Texas. Our mission is to help home service professionals earn the trust they deserve online. RealWork is the marketing engine behind thousands of contractors nationwide. We transform their best jobs into SEO-optimized stories, photos, and reviews that drive growth. Through integrations with leading field service platforms, we automate meaningful customer engagement after each job and use job conte\u2026",
+      "longitude": -97.739399,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-11-03T22:53:52Z",
+      "id": "5952420224",
+      "salary_min": 107343.56,
+      "salary_is_predicted": "1",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Tarrytown, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ]
+      },
+      "title": "Senior Backend Software Engineer",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "RealWork Labs, Inc."
+      },
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      }
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/details/5948634482?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk0ODYzNDQ4MiIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.TD3P8P-iQ6nKG8EFeZC9yvYZG7XE4Q1d8p8TsACGl4k",
+      "salary_max": 127077.7,
+      "latitude": 33.154117,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Uber Freight"
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5948634482",
+      "salary_is_predicted": "1",
+      "location": {
+        "display_name": "Frisco, Collin County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Frisco"
+        ]
+      },
+      "description": "Schedule: Full Time Job Type: Hybrid Salary Type: Salary Req : 3593 About the Team The Uber Freight team is building a better future for shipping. We believe that when shippers and carriers have the freedom to move together, the entire industry moves ahead. Our teams design and build innovative applications, distributed systems, and real-time models to power our global logistics marketplace, spanning the Carrier experience, high-throughput Shipper enterprise portals, internal operations tooling\u2026",
+      "contract_time": "full_time",
+      "longitude": -96.760106,
+      "created": "2026-11-01T00:35:16Z",
+      "salary_min": 127077.7,
+      "title": "Senior Software Engineer (Backend)"
+    },
+    {
+      "contract_time": "full_time",
+      "description": "TeamNextdoor Nextdoor (NASDAQ:NXDR) is the essential neighborhood network. Neighbors, public agencies, and businesses use Nextdoor to connect around local information that matters in more than 350,000 neighborhoods across 11 countries. Nextdoor builds innovative technology to foster local community, share important news, and create neighborhood connections at scale. Download the app and join the neighborhood at nextdoor.com . Meet Your Future Neighbors As a Software Engineer at Nextdoor, you\u2019ll\u2026",
+      "longitude": -96.767002,
+      "created": "2026-11-19T07:53:52Z",
+      "title": "Senior Software Engineer - Backend",
+      "salary_min": 165000,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTcxNTk1MTQ0In0.RKuVSlJlVoFuFQJ80I1OzdBIFeRjHTm9bQJsvHzpme0",
+      "redirect_url": "https://www.adzuna.com/details/5971595144?utm_medium=api&utm_source=0571a214",
+      "latitude": 32.798895,
+      "salary_max": 220000,
+      "category": {
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Nextdoor"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ],
+        "display_name": "Dallas, Texas",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5971595144"
+    },
+    {
+      "created": "2026-12-05T11:11:52Z",
+      "title": "Senior Lead Software Engineer \u2013 Java/Backend",
+      "salary_min": 172781.66,
+      "contract_time": "full_time",
+      "description": "At Schwab, you\u2019re empowered to make an impact on your career. Here, innovative thought meets creative problem solving, helping us challenge the status quo and transform the finance industry together. We believe in the importance of in-office collaboration and fully intend for the selected candidate for this role to work on site in the specified location(s). The Portfolio Accounting Digital Utilities organization plays a critical role in Schwabs digital transformation, delivering shared services\u2026",
+      "longitude": -97.865683,
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Charles Schwab"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "1",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bee Cave, Travis County"
+      },
+      "id": "5991299887",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTkxMjk5ODg3In0.d1hJEVwTy3C1h1jMpZfHToDctKfN06XIDuJ7nMZV8k0",
+      "redirect_url": "https://www.adzuna.com/land/ad/5991299887?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=99B7704A9EDC575E3E070025EE5F6BB236B24D54",
+      "latitude": 30.320233,
+      "salary_max": 172781.66
+    },
+    {
+      "salary_max": 220701.08,
+      "latitude": 30.291229,
+      "redirect_url": "https://www.adzuna.com/details/5994795629?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NDc5NTYyOSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.LHuNyHoJ9zahAKHnJCqB-1e8s1kgYAV49fHCqnw-h94",
+      "longitude": -97.764294,
+      "description": "Role Summary McAfee is seeking a Senior Backend Engineer to help design, build, and scale the backend services that power our security products and cloud platforms. In this role, you will be responsible for developing high-performance microservices, APIs, and distributed systems using Golang and Python, while collaborating closely with product, platform, and security engineering teams. The ideal candidate is passionate about building reliable, scalable systems, has strong cloud-native developme\u2026",
+      "salary_min": 220701.08,
+      "id": "5994795629",
+      "salary_is_predicted": "1",
+      "title": "Senior Golang & Python Backend Engineer",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Frisco"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Frisco, Collin County"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-12-08T11:47:36Z",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "McAfee, Inc."
+      },
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "salary_max": 154384.39,
+      "latitude": 32.633077,
+      "redirect_url": "https://www.adzuna.com/details/5974936128?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk3NDkzNjEyOCIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.c6g4gxCoHFOg8XaH-Q-BYPOhpUOCAuNIOpLGt2CYGsI",
+      "longitude": -97.152093,
+      "description": "D.R. Horton, Inc., the largest homebuilder in the U.S., was founded in 1978 and is a publicly traded company on the New York Stock Exchange. It is engaged in the construction and sale of high-quality homes designed principally for the entry-level and first time move-up markets. The Company also provides mortgage financing and title services for homebuyers through its mortgage and title subsidiaries. Please visit our website at www.drhorton.com for more information. D.R. Horton, Inc. is currentl\u2026",
+      "id": "5974936128",
+      "salary_min": 154384.39,
+      "salary_is_predicted": "1",
+      "title": "Senior Software Engineer - Backend Services",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Arlington, Tarrant County",
+        "area": [
+          "US",
+          "Texas",
+          "Tarrant County",
+          "Arlington"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-11-22T06:19:13Z",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Taleo Social Sourcing"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "latitude": 30.272921,
+      "salary_max": 193820,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk0NTQxODg0MiIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.aR12Y1ff3z1qeU1FSl-XfghiiLd4vqjP4YEYSdSnLoA",
+      "redirect_url": "https://www.adzuna.com/details/5945418842?utm_medium=api&utm_source=0571a214",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Procore Technologies"
+      },
+      "salary_is_predicted": "0",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "id": "5945418842",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "longitude": -97.744386,
+      "contract_time": "full_time",
+      "description": "Ever wanted to build the engine that keeps millions of documents flowing without a hiccup? We\u2019re hiring a Senior Software Engineer in Austin to own a mission-critical document-rendering microservice, written in Go and backed by Postgres, that turns templates, reports, and exports into reliable, lightning-fast delivery at serious scale. You\u2019ll take a Rails monolith and break it into something clean, modular, and a joy to work in, setting the patterns and standards the whole team builds on, and s\u2026",
+      "title": "Senior Software Engineer, Backend (Golang)",
+      "salary_min": 140960,
+      "created": "2026-10-29T03:32:50Z"
+    },
+    {
+      "salary_max": 170000,
+      "latitude": 31.709263,
+      "redirect_url": "https://www.adzuna.com/details/6000659081?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI2MDAwNjU5MDgxIn0.pxeeALFnLMFLGxyK-abUtg4fg8YRYDcGzrWUzQK9t8g",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Cowen Enterprises Group"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "id": "6000659081",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas"
+        ],
+        "display_name": "Texas, US",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "longitude": -98.656775,
+      "description": "Backend Engineer: Senior 1 \u2014 a fully remote Backend Engineer role based in Texas. The position pays $130,000 - $170,000. It calls for 5 - 7 years of experience. Core skills and stack: Java, React, CSS, MySQL, AWS, Git, Jira, Slack. Visa transfers are supported for this role. Cowen Enterprises Group is handling this search \u2014 apply here and we will walk your application through. Requirements: 5 - 7 years of experience \u00b7 Tech stack: Java, React, CSS, MySQL, AWS, Git, Jira, Slack \u00b7 Visa transfers s\u2026",
+      "contract_time": "full_time",
+      "salary_min": 130000,
+      "title": "Backend Engineer: Senior 1",
+      "created": "2026-12-12T00:49:54Z"
+    },
+    {
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Coinbase"
+      },
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_is_predicted": "1",
+      "title": "Senior Software Engineer, Backend (Consumer - Risk)",
+      "id": "5955884322",
+      "salary_min": 223567.28,
+      "created": "2026-11-06T14:07:15Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "longitude": -97.764294,
+      "description": "Ready to do the most impactful work of your career? https://www.coinbase.com/?utm\\_campaign=mt\\_o\\_m\\_w\\_m\\_m\\_\\_coi\\_0\\_jd-onchain&utm\\_source=coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn't a place for complacency. It's a place to be pushed pas\u2026",
+      "latitude": 30.291229,
+      "salary_max": 223567.28,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1NTg4NDMyMiIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.Ns7c9J8MWtzsjE314V-zKDNiOpzTL8e9Jq5_N1rHU7I",
+      "redirect_url": "https://www.adzuna.com/details/5955884322?utm_medium=api&utm_source=0571a214"
+    },
+    {
+      "salary_min": 179476.45,
+      "title": "Senior Lead Software Engineer - Backend",
+      "created": "2026-11-12T00:41:23Z",
+      "longitude": -96.733343,
+      "description": "Overview Who we are Collaborative. Respectful. A place to dream and do. These are just a few words that describe what life is like at Toyota. As one of the world\u2019s most admired brands, Toyota is growing and leading the future of mobility through innovative, high-quality solutions designed to enhance lives and delight those we serve. We\u2019re looking for talented team members who want to Dream. Do. Grow. with us. An important part of the Toyota family is Toyota Financial Services (TFS), the finance\u2026",
+      "contract_time": "full_time",
+      "id": "5962575241",
+      "salary_is_predicted": "1",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Plano"
+        ],
+        "display_name": "Plano, Collin County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Toyota"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "salary_max": 179476.45,
+      "latitude": 33.060381,
+      "redirect_url": "https://www.adzuna.com/details/5962575241?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk2MjU3NTI0MSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.55itp1qSvYG65hntVG5qofZAHTsRxACWH9PouPo1Rus"
+    },
+    {
+      "description": "Senior .NET Backend Engineer / Technical Lead (Azure Cloud & Architecture Focus) Required Experience 14 years of software engineering experience with strong expertise in C#, .NET Core, and .NET 8/10 Deep hands-on experience designing, developing, and supporting cloud-native applications on Microsoft Azure Strong experience with Azure services including: Azure Kubernetes Service (AKS) Azure Service Bus Azure Storage Azure Functions Azure Key Vault Azure Monitor / Application Insights Azure API M\u2026",
+      "longitude": -96.9485,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk2OTUwOTQ2NyIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.2Wv4qi5_2jL0L09zeGrEjGl_DPlTBuQN8Ai6jSqFirM",
+      "redirect_url": "https://www.adzuna.com/land/ad/5969509467?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=D516D7CD02B5712747F496E9003789A4A576507D",
+      "latitude": 32.8137,
+      "salary_max": 79374.98,
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "company": {
+        "display_name": "Mindlance",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "created": "2026-11-17T20:01:31Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Lead .Net developer",
+      "salary_is_predicted": "1",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Irving"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Irving, Dallas"
+      },
+      "id": "5969509467",
+      "salary_min": 79374.98
+    },
+    {
+      "company": {
+        "display_name": "Programmers.io",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_min": 120260.14,
+      "id": "5989004926",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Plano"
+        ],
+        "display_name": "Plano, Collin County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_is_predicted": "1",
+      "title": "Senior Data, AI & Reliability Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-12-03T23:02:16Z",
+      "longitude": -96.733343,
+      "description": "Role Descriptions: Must Have Technical/Functional Skills Senior backend engineering experience within enterprise environments Strong data pipeline and data integrity experience Experience moving, transforming, and synchronizing content, articles, and structured/unstructured data between systems AI/LLM integration experience, including RAG, MCP, agents, and/or AI-enabled knowledge tools Strong API, integration, and automation experience Observability-first engineering mindset, including logging,\u2026",
+      "salary_max": 120260.14,
+      "latitude": 33.060381,
+      "redirect_url": "https://www.adzuna.com/details/5989004926?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTg5MDA0OTI2In0.4npOgN6EXPQ7eXu8bb0uCyrSbmh4f5Py_4uxHPVKu0E"
+    },
+    {
+      "description": "Company Overview: Req ID: 396356 NTT DATA strives to hire exceptional, innovative and passionate individuals who want to grow with us. If you want to be part of an inclusive, adaptable, and forward-thinking organization, apply now. NTT DATA's Client is currently seeking a Senior Full Stack Backend Engineer (Java, Spring Boot, Cloud & DevOps) to join their team in Irving, Texas (US-TX), United States (US). Job Description - Senior Software Engineer Role Overview: Senior hands-on engineering role\u2026",
+      "longitude": -96.964845,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTQ3MDY2MTEyIn0.G00YuNLQUsdChGGg3MeTeNLAU6nNnQ6hO9lte-_mhSk",
+      "redirect_url": "https://www.adzuna.com/details/5947066112?utm_medium=api&utm_source=0571a214",
+      "latitude": 32.847087,
+      "salary_max": 127387.59,
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "company": {
+        "display_name": "NTT Data Americas, Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "created": "2026-10-30T11:43:10Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "1",
+      "title": "Senior Full Stack Backend Engineer (Java, Spring Boot, Cloud & DevOps)",
+      "location": {
+        "display_name": "Irving, Dallas",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Irving"
+        ]
+      },
+      "id": "5947066112",
+      "salary_min": 127387.59
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4OTc4NjU1OSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.DEm_3dObYIvxEQdX7WeDx0qhIqlrCNSQe8qVULkPTV4",
+      "redirect_url": "https://www.adzuna.com/details/5989786559?utm_medium=api&utm_source=0571a214",
+      "latitude": 30.291229,
+      "salary_max": 186905.98,
+      "description": "Your opportunity At Schwab, you're empowered to make an impact on your career. Here, innovative thought meets creative problem solving, helping us challenge the status quo and transform the finance industry together. We believe in the importance of in-office collaboration and fully intend for the selected candidate for this role to work on site in the specified location(s). The Portfolio Accounting Digital Utilities organization plays a critical role in Schwab's digital transformation, deliveri\u2026",
+      "longitude": -97.764294,
+      "created": "2026-12-04T11:40:21Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "1",
+      "title": "Senior Lead Software Engineer - Java/Backend",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5989786559",
+      "salary_min": 186905.98,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Charles Schwab"
+      }
+    },
+    {
+      "latitude": 32.798895,
+      "salary_max": 125000,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkzODI0ODg0NSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.iTHeL9l0g2_iq8JCcyxNQ6azGiC1xQHWocLVzTPv2jQ",
+      "redirect_url": "https://www.adzuna.com/details/5938248845?utm_medium=api&utm_source=0571a214",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "company": {
+        "display_name": "Modern Family Law",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "salary_is_predicted": "0",
+      "location": {
+        "display_name": "Dallas, Texas",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ]
+      },
+      "id": "5938248845",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "longitude": -96.767002,
+      "contract_time": "full_time",
+      "description": "We\u2019re building the future of legal services. Modern Family Law, a fast-growing national law firm specializing in family law, is seeking a Senior Frontend React Engineer. We are building a new technology product for family law, where the quality of the user experience matters because clients and attorneys will rely on it for real legal workflows. This is a greenfield build integrating enterprise systems, payments, data and AI capabilities, and the frontend architecture established in this role w\u2026",
+      "title": "Senior Frontend React Engineer",
+      "salary_min": 115000,
+      "created": "2026-10-22T13:42:26Z"
+    },
+    {
+      "contract_time": "full_time",
+      "description": "We\u2019re building the future of legal services. Modern Family Law, a fast-growing national law firm specializing in family law, is seeking a Senior Frontend React Engineer. We are building a new technology product for family law, where the quality of the user experience matters because clients and attorneys will rely on it for real legal workflows. This is a greenfield build integrating enterprise systems, payments, data and AI capabilities, and the frontend architecture established in this role w\u2026",
+      "longitude": -97.744386,
+      "created": "2026-10-22T13:42:26Z",
+      "title": "Senior Frontend React Engineer",
+      "salary_min": 115000,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTM4MjQ4ODM4In0.4SuozyHS-Cxbjqlaxdc8RCNySJb2k643jLP0Sy8PXCQ",
+      "redirect_url": "https://www.adzuna.com/details/5938248838?utm_medium=api&utm_source=0571a214",
+      "latitude": 30.272921,
+      "salary_max": 125000,
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "display_name": "Modern Family Law",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "0",
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "id": "5938248838"
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/details/5936556819?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTM2NTU2ODE5In0.FPpWKPDqQiLg-nYL3MNIKFt9R-z0xS4jv_Ig3PVkGIc",
+      "salary_max": 180000,
+      "latitude": 30.272921,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5936556819",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "salary_is_predicted": "0",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Self Financial"
+      },
+      "category": {
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "description": "About Self Financial Self Financial is a venture-backed, high-growth FinTech company with a mission to increase economic inclusion and financial resilience by empowering people to build credit and build savings. We challenge the status quo of the credit industry by giving people accessible tools to take control of their credit, with a focus on the 100 million Americans who have no or low credit. We're looking for people who share our passion, tackle challenges, find solutions, and make the fina\u2026",
+      "contract_time": "full_time",
+      "contract_type": "permanent",
+      "longitude": -97.744386,
+      "created": "2026-10-21T06:48:40Z",
+      "salary_min": 155000,
+      "title": "Backend Software Engineer"
+    },
+    {
+      "id": "5997015107",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Self Financial"
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs"
+      },
+      "salary_max": 180000,
+      "latitude": 30.272921,
+      "redirect_url": "https://www.adzuna.com/details/5997015107?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NzAxNTEwNyIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.YSsB7m676Q5GDnMdISoIQ7R9nyXdRw8s2_04-w8W3p0",
+      "salary_min": 155000,
+      "title": "Backend Software Engineer",
+      "created": "2026-12-10T01:17:09Z",
+      "contract_type": "permanent",
+      "longitude": -97.744386,
+      "description": "About Self Financial Self Financial is a venture-backed, high-growth FinTech company with a mission to increase economic inclusion and financial resilience by empowering people to build credit and build savings. We challenge the status quo of the credit industry by giving people accessible tools to take control of their credit, with a focus on the 100 million Americans who have no or low credit. We're looking for people who share our passion, tackle challenges, find solutions, and make the fina\u2026",
+      "contract_time": "full_time"
+    },
+    {
+      "salary_max": 113577.06,
+      "latitude": 32.8137,
+      "redirect_url": "https://www.adzuna.com/land/ad/5969509499?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=2A663A3C7D0C0D37891E5286D5E3F78374559C1E",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk2OTUwOTQ5OSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.UUBSqm4iPbxUvhH-BS9F9vPjsgkYf7Q7hleKtlbXSmA",
+      "longitude": -96.9485,
+      "description": "Job Title: .NET Backend Engineer / Technical Lead Location: Irving, TX (Hybrid, 3 Days Onsite in office, 2 days remote) Duration: 12 months, possibility to extend or convert Job Description: Senior .NET Backend Engineer / Technical Lead (Azure Cloud & Architecture Focus) We are looking for more than a senior . NET developer . We need a hands-on technical leader who can take ownership from requirements \u2192 architecture \u2192 design \u2192 implementation \u2192 testing \u2192 deployment \u2192 production support . The rig\u2026",
+      "id": "5969509499",
+      "salary_min": 113577.06,
+      "salary_is_predicted": "1",
+      "title": "Lead .Net Developer",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Irving"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Irving, Dallas"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-11-17T20:01:32Z",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Mindlance"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      }
+    },
+    {
+      "company": {
+        "display_name": "InfoVision, Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "id": "5996473625",
+      "salary_min": 155173.5,
+      "title": "Senior Java Backend Developer \u2014 AI/LLM Capabilities",
+      "salary_is_predicted": "1",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Highland Park"
+        ],
+        "display_name": "Highland Park, Dallas",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-12-09T15:37:50Z",
+      "longitude": -96.765058,
+      "description": "Role: Senior Java Backend Developer \u2014 AI/LLM Capabilities Location: Dallas, TX / New Jersey Type: Long-Term Contract Looking for a Senior Java Backend Developer with strong AI engineering capabilities to build and deploy enterprise-grade microservices and intelligent agent workflows integrated into production systems. Must-Haves: Extensive experience with Spring Boot and Spring Cloud \u2014 architecting and deploying scalable microservices Strong RESTful and gRPC API design and development Expert-le\u2026",
+      "salary_max": 155173.5,
+      "latitude": 32.760168,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996473625?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=0C536503BFF7E7CA757216E6EE08C6379BBC1A50",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjQ3MzYyNSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.-HjY0BZUwkueCe-819NnTzAgef3FvZjf3Kt5Dkjugjc"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjU3NzE3NCIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.r23tX3sGxNdGIj83hjIHoCm7KBM02jZEpvQlsN9YQGI",
+      "redirect_url": "https://www.adzuna.com/land/ad/5996577174?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=D262F1272A5A7CBB362AA18898F45B9C9EF9BF0C",
+      "latitude": 32.760168,
+      "salary_max": 156017.67,
+      "description": "Senior Java Backend Developer \u2014 AI/LLM Capabilities Dallas, TX / New Jersey Long-Term Contract Looking for a Senior Java Backend Developer with strong AI engineering capabilities to build and deploy enterprise-grade microservices and intelligent agent workflows integrated into production systems. Must-Haves: Extensive experience with Spring Boot and Spring Cloud \u2014 architecting and deploying scalable microservices Strong RESTful and gRPC API design and development Expert-level Python with hands-\u2026",
+      "longitude": -96.765058,
+      "created": "2026-12-09T17:37:56Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "1",
+      "title": "Senior Java Backend Developer \u2014 AI/LLM Exp",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Dallas",
+          "Highland Park"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Highland Park, Dallas"
+      },
+      "id": "5996577174",
+      "salary_min": 156017.67,
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "company": {
+        "display_name": "InfoVision, Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      }
+    },
+    {
+      "salary_max": 97720.74,
+      "latitude": 32.991235,
+      "redirect_url": "https://www.adzuna.com/land/ad/5996371083?se=XITzJwv28RGtX7yeciEipw&utm_medium=api&utm_source=0571a214&v=064773BA1E95C9E841E7A5710E16E35E784C8C54",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NjM3MTA4MyIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0._aE5MQUezYuWNIOYjzylIssBzP-3ymOfoAZFtDhbXY0",
+      "longitude": -97.195014,
+      "description": "Job Title: Senior Java Developer / Java Backend Engineer Experience: 10 Years Job Type: Full-Time Location: Westlake, TX - Onsite Job Summary We are seeking an experienced Senior Java Backend Developer with strong expertise in Java, Spring Boot, Spring MVC, Spring Core, and RESTful API development. The ideal candidate will have hands-on experience designing and developing scalable, secure, and high-performance backend applications, with a strong understanding of domain-driven API design, cloud \u2026",
+      "id": "5996371083",
+      "salary_min": 97720.74,
+      "title": "Java Backend Engineer - Westlake, TX",
+      "salary_is_predicted": "1",
+      "location": {
+        "display_name": "Westlake, Denton County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Denton County",
+          "Westlake"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-12-09T13:35:55Z",
+      "company": {
+        "display_name": "Acnovate Corporation",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      }
+    },
+    {
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "display_name": "Coinbase",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Senior Software Engineer",
+      "salary_is_predicted": "1",
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "display_name": "Tarrytown, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5938103408",
+      "salary_min": 240368.81,
+      "created": "2026-10-22T11:34:12Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "longitude": -97.764294,
+      "description": "Ready to do the most impactful work of your career? https://www.coinbase.com/?utm\\_campaign=mt\\_o\\_m\\_w\\_m\\_m\\_\\_coi\\_0\\_jd-onchain&utm\\_source=coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn't a place for complacency. It's a place to be pushed pas\u2026",
+      "latitude": 30.291229,
+      "salary_max": 240368.81,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiWElUekp3djI4Ukd0WDd5ZWNpRWlwdyIsImkiOiI1OTM4MTAzNDA4In0.vSs8noxvfYxBCzmZEgAOaKKUYw9XfKrisbYkzyOZG0o",
+      "redirect_url": "https://www.adzuna.com/details/5938103408?utm_medium=api&utm_source=0571a214"
+    },
+    {
+      "longitude": -96.767002,
+      "description": "ABOUT BESTOW Life insurance is one of the world's most important products. It's also one of the hardest to build, distribute, and modernize. Bestow exists to change that. Bestow is a leading vertical technology platform serving some of the largest and most innovative life insurers. Our platform unifies the fragmented, legacy value chain, enabling carriers to launch products in weeks instead of years. Carriers choose us to scale and operate at unprecedented speed, powered by AI and automation. B\u2026",
+      "contract_time": "full_time",
+      "salary_min": 180000,
+      "title": "Engineering Manager",
+      "created": "2026-12-09T07:51:48Z",
+      "salary_max": 205000,
+      "latitude": 32.798895,
+      "redirect_url": "https://www.adzuna.com/details/5995982239?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NTk4MjIzOSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.BP9mrxAwnlFdvG7W9Ycq636Pdtj09hnEXlZ9cpZBnm0",
+      "id": "5995982239",
+      "salary_is_predicted": "0",
+      "location": {
+        "display_name": "Dallas, Texas",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Dallas"
+        ]
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Bestow"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      }
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5964341515",
+      "salary_is_predicted": "1",
+      "location": {
+        "display_name": "Denton, Denton County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Denton County",
+          "Denton"
+        ]
+      },
+      "company": {
+        "display_name": "Teaching Strategies",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.com/details/5964341515?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk2NDM0MTUxNSIsInMiOiJYSVR6Snd2MjhSR3RYN3llY2lFaXB3In0.AGC5k7f1IJRc24Fd-x1mWyW8MKuEkKUuPVnU3qQYC0U",
+      "salary_max": 150588.19,
+      "latitude": 33.2202,
+      "created": "2026-11-13T05:01:05Z",
+      "salary_min": 150588.19,
+      "title": "Senior Full Stack EngineerSmartCenter (Remote)",
+      "description": "Be a Part of our Team! Join a working team that is dedicated to the mission of the work we do! Teaching Strategies is an innovative edtech organization focused on connecting teachers, children, and families. As front runners in the early childhood education market, we build dynamic, top-quality digital products that integrate all of the essential elements of a high-quality solution: curriculum, assessment, professional development, and family engagement. We are building a team of results-orient\u2026",
+      "contract_time": "full_time",
+      "longitude": -97.1465
+    }
+  ],
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "mean": 160821.11,
+  "count": 35
+}

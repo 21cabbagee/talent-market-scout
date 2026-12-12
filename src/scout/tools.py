@@ -3,9 +3,11 @@
 import json
 import re
 import time
+from contextlib import contextmanager
+from contextvars import ContextVar
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any, Iterator, Optional
 
 import httpx
 from langchain_core.tools import tool
@@ -17,6 +19,20 @@ ADZUNA_BASE_URL = "https://api.adzuna.com/v1/api/jobs"
 MAX_RESULTS_PER_PAGE = 50
 DEFAULT_TIMEOUT_SECONDS = 10.0
 MAX_RETRIES = 3
+
+_RAW_SAVE_DIR_OVERRIDE: ContextVar[Optional[Path]] = ContextVar(
+    "raw_save_dir_override", default=None
+)
+
+
+@contextmanager
+def use_raw_save_dir(save_dir: Optional[Path]) -> Iterator[None]:
+    """Temporarily route save_raw=True payloads to a specific directory within the current context."""
+    token = _RAW_SAVE_DIR_OVERRIDE.set(save_dir)
+    try:
+        yield
+    finally:
+        _RAW_SAVE_DIR_OVERRIDE.reset(token)
 
 COUNTRY_CURRENCY_MAP = {
     "in": "INR",
@@ -170,7 +186,8 @@ def fetch_adzuna_jobs(
             if response.status_code == 200:
                 data = response.json()
                 if save_raw:
-                    _save_raw_payload(data, query, location, page_num, save_dir=raw_save_dir)
+                    effective_dir = raw_save_dir or _RAW_SAVE_DIR_OVERRIDE.get()
+                    _save_raw_payload(data, query, location, page_num, save_dir=effective_dir)
                 raw_results = data.get("results", [])
                 normalized = [
                     normalize_adzuna_job(item, country_code=cc)

@@ -1,0 +1,278 @@
+{
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "results": [
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5983861150",
+      "salary_is_predicted": "1",
+      "redirect_url": "https://www.adzuna.com/land/ad/5983861150?se=UsIwIAv28RGSCe0hnxOY1A&utm_medium=api&utm_source=0571a214&v=6567C0031DA4BC4D656C7040EFB983D27F853A42",
+      "created": "2026-11-30T22:48:25Z",
+      "contract_time": "full_time",
+      "salary_max": 150950.38,
+      "longitude": -97.865683,
+      "title": "Senior Backend Engineer - Databases - Analytics",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever \u2026",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4Mzg2MTE1MCIsInMiOiJVc0l3SUF2MjhSR1NDZTBobnhPWTFBIn0.0xVQZidcSasxr2fyIWiExhHL2faFl6_Kx9oStE6L0tc",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Grafana Labs"
+      },
+      "location": {
+        "display_name": "Bee Cave, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ]
+      },
+      "salary_min": 150950.38,
+      "latitude": 30.320233
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5983861465",
+      "salary_is_predicted": "1",
+      "redirect_url": "https://www.adzuna.com/land/ad/5983861465?se=UsIwIAv28RGSCe0hnxOY1A&utm_medium=api&utm_source=0571a214&v=CD3D75330FCD7769A24F86D28B73E60E2E035730",
+      "created": "2026-11-30T22:48:48Z",
+      "contract_time": "full_time",
+      "longitude": -97.865683,
+      "salary_max": 149645.03,
+      "title": "Senior Backend Engineer - Databases Tempo",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever \u2026",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVXNJd0lBdjI4UkdTQ2UwaG54T1kxQSIsImkiOiI1OTgzODYxNDY1In0.6TKEOP7Mma-OC3yOCnJhffJNes8x2yYu__rqIjIeyZQ",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Grafana Labs"
+      },
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bee Cave, Travis County"
+      },
+      "salary_min": 149645.03,
+      "latitude": 30.320233
+    },
+    {
+      "contract_time": "full_time",
+      "longitude": -97.744386,
+      "salary_max": 111608.57,
+      "title": "Senior Backend Engineer",
+      "description": "Build cloud-based technology powering live sports and streaming experiences. At TGI Sport, we develop technology that helps broadcasters, sports organisations and streaming platforms deliver content to audiences around the world. We're looking for a Senior Backend Engineer to work on our video streaming and content delivery technology, including Smartfeed, our platform that supports the distribution and management of digital video content across different devices and streaming services. Our Mis\u2026",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVXNJd0lBdjI4UkdTQ2UwaG54T1kxQSIsImkiOiI1OTg0ODEzNjIwIn0.MKiozZU6ujtAPUujr63b8frhy0SY53kEhkEhE6ie6ts",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "company": {
+        "display_name": "TGI Sport Holdings Pty Limited",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Austin, Travis County"
+      },
+      "salary_min": 111608.57,
+      "latitude": 30.272921,
+      "id": "5984813620",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "1",
+      "redirect_url": "https://www.adzuna.com/details/5984813620?utm_medium=api&utm_source=0571a214",
+      "created": "2026-12-01T09:36:32Z"
+    },
+    {
+      "latitude": 30.272921,
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "salary_min": 140000,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVXNJd0lBdjI4UkdTQ2UwaG54T1kxQSIsImkiOiI1OTc1ODUyMjQwIn0.RKI1gql7GA8S-uDffHnPPNFtGCdLMTH032za1V9Bc-Q",
+      "category": {
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Halcyon"
+      },
+      "title": "Senior Backend Cloud Engineer",
+      "description": "What we do: Halcyon is the industry\u2019s first dedicated, adaptive security platform that combines multiple proprietary advanced prevention engines along with AI models focused specifically on stopping ransomware. Who we are: Halcyon was formed in 2021 by a team of cyber industry veterans after battling the scourge of ransomware (and advanced threats) for years at some of the largest global security vendors. Comprised of leaders from Cylance (now Blackberry), Accuvant (now Optiv), Fireye and ISS X\u2026",
+      "salary_max": 200000,
+      "longitude": -97.744386,
+      "contract_time": "full_time",
+      "created": "2026-11-23T01:39:46Z",
+      "redirect_url": "https://www.adzuna.com/details/5975852240?utm_medium=api&utm_source=0571a214",
+      "salary_is_predicted": "0",
+      "id": "5975852240",
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "salary_min": 172781.66,
+      "location": {
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bee Cave, Travis County"
+      },
+      "latitude": 30.320233,
+      "company": {
+        "display_name": "Charles Schwab",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5MTI5OTg4NyIsInMiOiJVc0l3SUF2MjhSR1NDZTBobnhPWTFBIn0.U5mIcQw8p57LEs-Ju20gq4aOOqcq7Yj6_YHmapQ3K8U",
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "description": "At Schwab, you\u2019re empowered to make an impact on your career. Here, innovative thought meets creative problem solving, helping us challenge the status quo and transform the finance industry together. We believe in the importance of in-office collaboration and fully intend for the selected candidate for this role to work on site in the specified location(s). The Portfolio Accounting Digital Utilities organization plays a critical role in Schwabs digital transformation, delivering shared services\u2026",
+      "title": "Senior Lead Software Engineer \u2013 Java/Backend",
+      "contract_time": "full_time",
+      "longitude": -97.865683,
+      "salary_max": 172781.66,
+      "created": "2026-12-05T11:11:52Z",
+      "redirect_url": "https://www.adzuna.com/land/ad/5991299887?se=UsIwIAv28RGSCe0hnxOY1A&utm_medium=api&utm_source=0571a214&v=99B7704A9EDC575E3E070025EE5F6BB236B24D54",
+      "salary_is_predicted": "1",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5991299887"
+    },
+    {
+      "redirect_url": "https://www.adzuna.com/details/5994795629?utm_medium=api&utm_source=0571a214",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NDc5NTYyOSIsInMiOiJVc0l3SUF2MjhSR1NDZTBobnhPWTFBIn0.Jax7xrmr5ci5oSlCZ5BdalZKhk040Dt52MwEKrn5rEg",
+      "company": {
+        "display_name": "McAfee, Inc.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Frisco"
+        ],
+        "display_name": "Frisco, Collin County"
+      },
+      "salary_min": 220701.08,
+      "latitude": 30.291229,
+      "created": "2026-12-08T11:47:36Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "longitude": -97.764294,
+      "id": "5994795629",
+      "salary_max": 220701.08,
+      "title": "Senior Golang & Python Backend Engineer",
+      "salary_is_predicted": "1",
+      "description": "Role Summary McAfee is seeking a Senior Backend Engineer to help design, build, and scale the backend services that power our security products and cloud platforms. In this role, you will be responsible for developing high-performance microservices, APIs, and distributed systems using Golang and Python, while collaborating closely with product, platform, and security engineering teams. The ideal candidate is passionate about building reliable, scalable systems, has strong cloud-native developme\u2026"
+    },
+    {
+      "location": {
+        "display_name": "Tarrytown, Travis County",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_min": 186905.98,
+      "latitude": 30.291229,
+      "created": "2026-12-04T11:40:21Z",
+      "redirect_url": "https://www.adzuna.com/details/5989786559?utm_medium=api&utm_source=0571a214",
+      "category": {
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4OTc4NjU1OSIsInMiOiJVc0l3SUF2MjhSR1NDZTBobnhPWTFBIn0.YjuxIHQ0CM89qbnyQmzDd8xJy4W9PSXYtMx2kEDe_c0",
+      "company": {
+        "display_name": "Charles Schwab",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Senior Lead Software Engineer - Java/Backend",
+      "salary_is_predicted": "1",
+      "description": "Your opportunity At Schwab, you're empowered to make an impact on your career. Here, innovative thought meets creative problem solving, helping us challenge the status quo and transform the finance industry together. We believe in the importance of in-office collaboration and fully intend for the selected candidate for this role to work on site in the specified location(s). The Portfolio Accounting Digital Utilities organization plays a critical role in Schwab's digital transformation, deliveri\u2026",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "longitude": -97.764294,
+      "id": "5989786559",
+      "salary_max": 186905.98
+    },
+    {
+      "salary_is_predicted": "0",
+      "id": "5997015107",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-12-10T01:17:09Z",
+      "redirect_url": "https://www.adzuna.com/details/5997015107?utm_medium=api&utm_source=0571a214",
+      "description": "About Self Financial Self Financial is a venture-backed, high-growth FinTech company with a mission to increase economic inclusion and financial resilience by empowering people to build credit and build savings. We challenge the status quo of the credit industry by giving people accessible tools to take control of their credit, with a focus on the 100 million Americans who have no or low credit. We're looking for people who share our passion, tackle challenges, find solutions, and make the fina\u2026",
+      "title": "Backend Software Engineer",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "salary_max": 180000,
+      "longitude": -97.744386,
+      "salary_min": 155000,
+      "location": {
+        "display_name": "Austin, Travis County",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ]
+      },
+      "latitude": 30.272921,
+      "company": {
+        "display_name": "Self Financial",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "label": "Engineering Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVXNJd0lBdjI4UkdTQ2UwaG54T1kxQSIsImkiOiI1OTk3MDE1MTA3In0.lPuPsV7b_JONyBOOOzAgt2B5_N9N_NbY7tgmiAaCMc8"
+    }
+  ],
+  "count": 8,
+  "mean": 168750
+}

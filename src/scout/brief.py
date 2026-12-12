@@ -60,7 +60,7 @@ You MUST follow every grounding rule strictly:
    - "Low": < {CONFIDENCE_MEDIUM_MIN} postings
 3. Choose `hiring_outlook` strictly from: "Favourable", "Competitive", or "Hard to fill", and provide a one-line `outlook_reason` citing an exact statistic from `analysis_results`.
 4. Keep in mind that job postings measure employer demand, not active candidate supply — never claim candidate supply counts or unemployment rates.
-5. For `recommendations.salary_band`, quote the exact P25-P75 / median annual compensation from `analysis_results.compensation` in its reporting currency, or write "Not disclosed (insufficient disclosed salary postings)" if `median_annual` is null.
+5. For `recommendations.salary_band`, quote the exact P25, P75, and median annual compensation values from `analysis_results.compensation` in its reporting currency (e.g., "INR 900,000 - 1,500,000 / year (median INR 1,200,000)"), or write "Not disclosed (insufficient disclosed salary postings)" if `median_annual` is null.
 6. Include `run_notes` with `postings_analysed = analysis_results["total_postings"]`, the run's questions/answers, and the assumptions from `analysis_results["assumptions"]`.
 """
 

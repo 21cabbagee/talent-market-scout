@@ -1,0 +1,67 @@
+{
+  "role": "Senior Backend Software Engineer",
+  "location": "Austin, Texas",
+  "summary": "The market for Senior Backend Software Engineers in Austin, Texas, is competitive, with 73 postings analyzed. Demand is high for AI and Java skills, indicating a need for engineers proficient in these areas.",
+  "insights": [
+    {
+      "finding": "AI is the most in-demand skill, appearing in 30.1% of postings.",
+      "confidence": "High",
+      "supporting_postings": 22
+    },
+    {
+      "finding": "Java is the second most sought-after skill, present in 21.9% of postings.",
+      "confidence": "High",
+      "supporting_postings": 16
+    },
+    {
+      "finding": "Python is a key skill, featured in 17.8% of job postings.",
+      "confidence": "High",
+      "supporting_postings": 13
+    },
+    {
+      "finding": "Demand exists for Microservices expertise, appearing in 12.3% of postings.",
+      "confidence": "Medium",
+      "supporting_postings": 9
+    },
+    {
+      "finding": "Databases are a required skill in 9.6% of the analyzed roles.",
+      "confidence": "Medium",
+      "supporting_postings": 7
+    },
+    {
+      "finding": "APIs and Distributed Systems are each mentioned in 8.2% of postings.",
+      "confidence": "Medium",
+      "supporting_postings": 6
+    },
+    {
+      "finding": "LLM and Spring Boot are also relevant skills, each appearing in 8.2% of postings.",
+      "confidence": "Medium",
+      "supporting_postings": 6
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Senior Backend Software Engineer",
+    "salary_band": "USD 122,400 - 192,500 / year (median USD 167,390)",
+    "top_skills_to_lead_with": [
+      "AI",
+      "Java",
+      "Python"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "The market is competitive due to 73 total postings analyzed for Senior Backend Software Engineers.",
+  "run_notes": {
+    "questions_asked": [
+      "What specific engineering discipline or specialization are you hiring for (e.g., Software, Mechanical, Electrical, Civil, DevOps)?",
+      "Which city or metro area in Texas are you targeting (e.g., Austin, Dallas, Houston), or is this role remote?"
+    ],
+    "answers_given": [
+      "Senior Backend Software Engineer in Austin, Texas, paid in USD"
+    ],
+    "postings_analysed": 73,
+    "assumptions_made": [
+      "Adzuna predicted salaries (salary_is_predicted=True) were treated as not disclosed and excluded from compensation statistics.",
+      "Confidence thresholds: High (>= 30 postings) stabilizes skill and salary distributions against single-employer skew; Medium (10-29 postings) is directional with sample-size caveats; Low (< 10 postings) reflects thin evidence."
+    ]
+  }
+}

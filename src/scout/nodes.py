@@ -14,7 +14,7 @@ from scout.brief import generate_market_brief
 from scout.config import settings
 from scout.schemas import ClarifyingDecision, SearchPlan
 from scout.state import ScoutState
-from scout.tools import dedupe_postings, search_jobs
+from scout.tools import dedupe_postings, search_jobs, use_raw_save_dir
 
 MAX_TOOL_CALLS_PER_ROUND = 4
 MAX_BROADEN_RETRIES = 2
@@ -357,21 +357,25 @@ def fetch_node(state: ScoutState) -> dict[str, Any]:
             }
         )
 
+    raw_save_dir_val = state.get("raw_save_dir")
+    save_dir_path = Path(str(raw_save_dir_val)) if raw_save_dir_val else None
+
     fetched_postings: list[dict[str, Any]] = []
-    for call_args in planned_calls:
-        try:
-            result = search_jobs.invoke(call_args)
-            if result.get("ok"):
-                fetched_postings.extend(result.get("postings") or [])
-            else:
+    with use_raw_save_dir(save_dir_path):
+        for call_args in planned_calls:
+            try:
+                result = search_jobs.invoke(call_args)
+                if result.get("ok"):
+                    fetched_postings.extend(result.get("postings") or [])
+                else:
+                    notes.append(
+                        f"search_jobs error for query={call_args['query']!r}, location={call_args['location']!r}: "
+                        f"{result.get('error')}"
+                    )
+            except Exception as exc:  # noqa: BLE001
                 notes.append(
-                    f"search_jobs error for query={call_args['query']!r}, location={call_args['location']!r}: "
-                    f"{result.get('error')}"
+                    f"search_jobs exception for query={call_args['query']!r}, location={call_args['location']!r}: {exc}"
                 )
-        except Exception as exc:  # noqa: BLE001
-            notes.append(
-                f"search_jobs exception for query={call_args['query']!r}, location={call_args['location']!r}: {exc}"
-            )
 
     return {
         "postings": fetched_postings,

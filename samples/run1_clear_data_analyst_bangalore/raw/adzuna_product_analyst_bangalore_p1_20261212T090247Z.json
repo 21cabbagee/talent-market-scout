@@ -1,0 +1,1505 @@
+{
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "mean": 1132500,
+  "count": 162,
+  "results": [
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4NDM0NDk1MyIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.S21ocurugxbuECRol-dTVJpQrQqth2kr9iY8pArdSJA",
+      "contract_time": "full_time",
+      "id": "5984344953",
+      "category": {
+        "label": "Accounting & Finance Jobs",
+        "tag": "accounting-finance-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "description": "This job is with Moody's, an inclusive employer and a member of myGwork \u2013 the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At Moody's, we unite the brightest minds to turn today\u2019s risks into tomorrow\u2019s opportunities. We do this by striving to create an inclusive environment where everyone feels welcome to be who they are\u2014with the freedom to exchange ideas, think innovatively, and listen to each other and customers in meaningful ways. Mo\u2026",
+      "salary_is_predicted": "0",
+      "created": "2026-12-01T14:57:13Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Moody's",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/land/ad/5984344953?se=Flw8ywr28RGFFajqpMGljw&utm_medium=api&utm_source=0571a214&v=C857D0836BB4B934E211CD29AA47D943087999E2",
+      "title": "AVP-Product Analyst- Digital Assets"
+    },
+    {
+      "created": "2026-12-08T17:39:40Z",
+      "salary_is_predicted": "0",
+      "description": "Your Job Koch Global Services is seeking a Product Analyst \u2013 Order to Cash (OTC) to support and enhance technology solutions across the OTC landscape. In this role, you will partner with business users, technical teams, and vendors to resolve application issues, analyze data, improve system capabilities, and deliver technology-driven solutions that support business outcomes. Our Team The OTC technology team supports applications and integrations across finance processes such as cash application\u2026",
+      "title": "Product Analyst",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Koch",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5994467973?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk0NDY3OTczIn0.TyQs3K5zWbLrzMDqbnQJuil8INrahDFuOgfY3Dyclco",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5994467973"
+    },
+    {
+      "title": "Senior Product Analyst",
+      "redirect_url": "https://www.adzuna.in/details/5970521178?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "MiQ"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-11-18T22:05:10Z",
+      "salary_is_predicted": "0",
+      "description": "Job Description Role: Senior Product Analyst Location: Bengaluru What you\u2019ll do We\u2019re MiQ, a global programmatic media partner for marketers and agencies. Our people are at the heart of everything we do, so you will be too. No matter the role or the location, we\u2019re all united in the vision to lead the programmatic industry and make it better. As a Sr. Product Analyst in our DnA Capabilities department, you\u2019ll have the chance to: \u25cf Be actively involved in and take ownership of critical aspects o\u2026",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5970521178",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk3MDUyMTE3OCIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.bT4GiAUulgCRwtN_-L-zdY_hxpo9e0evgAWfeB7SaYA",
+      "contract_time": "full_time"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk2MjY3MjgxIn0.glkZJjMeUGSMpaIBfO7_5l3xY09CnajImycUEHdxw14",
+      "contract_time": "full_time",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka"
+      },
+      "id": "5996267281",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "created": "2026-12-09T22:26:53Z",
+      "salary_is_predicted": "0",
+      "description": "Job Description Role: Senior Product Analyst Location: Bengaluru What you\u2019ll do We\u2019re MiQ, a global programmatic media partner for marketers and agencies. Our people are at the heart of everything we do, so you will be too. No matter the role or the location, we\u2019re all united in the vision to lead the programmatic industry and make it better. As a Sr. Product Analyst in our DnA Capabilities department, you\u2019ll have the chance to: \u25cf Be actively involved in and take ownership of critical aspects o\u2026",
+      "title": "Sr Product Analyst",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.in/details/5996267281?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "display_name": "MiQ",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      }
+    },
+    {
+      "created": "2026-12-10T09:52:29Z",
+      "description": "Company: Leadrat CRM (Dhinwa Solutions Pvt Ltd) Location: Bengaluru Experience: 0\u20136 months (Freshers welcome) Eligibility: Engineering graduates or MBA (Freshly graduated) About the Role We're looking for a sharp, curious Associate Product Analyst- Intern to join our Product team right out of college. This role is ideal for someone who wants to understand how a real product is built, measured, and improved - by working closely with Product Managers, Engineering, and Sales/Customer Success to tu\u2026",
+      "salary_is_predicted": "0",
+      "salary_min": 300000,
+      "title": "Associate Product Analyst Intern",
+      "salary_max": 360000,
+      "redirect_url": "https://www.adzuna.in/details/5996912762?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Leadrat"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk2OTEyNzYyIn0.x-YZMTD214XLw63O_diaPG73RPfDu9eI0H9-StyaVMM",
+      "contract_type": "contract",
+      "contract_time": "part_time",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka"
+      },
+      "id": "5996912762",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "id": "5969242056",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTY5MjQyMDU2In0.V1iOpb-pVCqizciuYgvMDTJRKNhFdsNPzILEvPKv9_o",
+      "contract_time": "full_time",
+      "salary_max": 600000,
+      "title": "Product Analyst Felicity Games",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.in/details/5969242056?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "display_name": "TalentRover LLP",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "created": "2026-11-17T22:24:51Z",
+      "salary_min": 600000,
+      "description": "Felicity Games Product Analyst / Sr. Product Analyst 2\u20134 Years of Experience Location: Bangalore ABOUT THE ROLE We are seeking a Product Analyst / Sr. Product Analyst to join our fast-paced, data-driven gaming team. You will solve high-impact product problems and influence game design, feature strategy, monetization, and retention through deep analytics and experimentation. This role works closely with Product, UA, Game Design, and Marketing teams to drive measurable business impact. WHAT WE AR\u2026",
+      "salary_is_predicted": "0"
+    },
+    {
+      "description": "Description KEY ACCOUNTABILITIES Work closely with the Business, Product and Technology teams to develop world class systems and processes. Leverage business context, data analytics including statistical modelling and data science skills to define the business problem to be solved, develop methodology and roadmap, and formulate solution approaches. Conduct deep dive analyses of business problems and formulate conclusions and recommendations to be presented to senior leadership. Simplify and aut\u2026",
+      "salary_is_predicted": "0",
+      "created": "2026-11-28T22:32:51Z",
+      "longitude": 77.59837,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "DP World"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5981946451?utm_medium=api&utm_source=0571a214",
+      "title": "Group Product Analyst II",
+      "latitude": 12.95703,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4MTk0NjQ1MSIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.vX4CdXRLrXZ3pVg0lGVD1HUe-NiAxUA9mEcPFiA4o8k",
+      "contract_time": "full_time",
+      "id": "5981946451",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      }
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk0MjcxNDA3In0.eJLhjoqC5q0Hi0mwslEW5eAx8Gw_0Z96ybZslQMXu4I",
+      "latitude": 12.95703,
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5994271407",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-12-08T12:44:59Z",
+      "longitude": 77.59837,
+      "salary_is_predicted": "0",
+      "description": "Company: Siemens Energy Industrial Turbomachinery India Private Limited Organization: Labor Director Business Unit: Human Resources Full / Part time: Full-time Experience Level: Professional / Experienced How to contribute to our vision Omterra is expanding its Travel & Expense portfolio across regulatory compliance, enterprise transformation, and global expansion initiatives within the HR Systems organization. To sustain effective execution and support upcoming project delivery, an experienced\u2026",
+      "title": "Product Analyst- Concur Travel & Expense",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.in/details/5994271407?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "display_name": "Omterra",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      }
+    },
+    {
+      "created": "2026-12-02T22:16:27Z",
+      "description": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you a\u2026",
+      "salary_is_predicted": "0",
+      "title": "Sr Product Analyst - Procure to Pay",
+      "company": {
+        "display_name": "Okta",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5986472686?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4NjQ3MjY4NiIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0._HZ8dGTk3KaCXPo_lPwLBuC-AMNnNfr82uYmDc1cnsQ",
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5986472686"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4OTgwNTc3OSIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.p07NAhY5eGrtLGMNdpUtWOOnLmYQeuH-OuOBuumlNA0",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "accounting-finance-jobs",
+        "label": "Accounting & Finance Jobs"
+      },
+      "id": "5989805779",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka"
+      },
+      "salary_is_predicted": "0",
+      "description": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you a\u2026",
+      "created": "2026-12-04T22:23:34Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Okta"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5989805779?utm_medium=api&utm_source=0571a214",
+      "title": "Senior Product Analyst - Finance (RTR)"
+    },
+    {
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5991327861",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTkxMzI3ODYxIn0.mgZ1suw9pjwZ6yZDMToHlsdKRmVyZpwlea7Al4hmvf0",
+      "contract_time": "full_time",
+      "latitude": 12.95703,
+      "title": "Product Definition Analyst",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Amadeus"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5991327861?utm_medium=api&utm_source=0571a214",
+      "created": "2026-12-05T22:17:51Z",
+      "longitude": 77.59837,
+      "salary_is_predicted": "0",
+      "description": "Job Title Product Definition Analyst Product Definition Analyst Job Summary Hotel Distribution at Amadeus focuses on enabling seamless connectivity between hotel content providers (chains, independent hotels, aggregators) and travel sellers (OTAs, TMCs, B2B partners) through scalable platforms and APIs. The platform aggregates and normalizes hotel content - including availability, pricing, and rich media from multiple sources such as direct connects, and third-party providers, and exposes it vi\u2026"
+    },
+    {
+      "created": "2026-12-06T17:31:50Z",
+      "salary_is_predicted": "0",
+      "description": "Level 1 Product Support Analyst Job Description Responsible for the analysis, replication and resolution from simple to high complexity problems, follow up of incoming Cases serving as Frontline Support customers hosted in the Sabre reservations system and using our broad portfolio of Solutions. Provides Technical support through different communication channels using advanced software and diagnostic tools, as well as recommends best business practices to customers on the application usability \u2026",
+      "title": "Product Support Analyst I",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Sabre Corporation"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5992275863?utm_medium=api&utm_source=0571a214",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5MjI3NTg2MyIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.lXwUGY2H3cS5PhHGVN_BbzmN1_KFixb1KbZbX2-o4zw",
+      "contract_time": "full_time",
+      "contract_type": "permanent",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka"
+      },
+      "id": "5992275863",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTc3MzIwMTMyIn0.NEEsnX9ckjO6YI5yBxXNohULSikpNDvS3VgjqMrOuFc",
+      "contract_time": "full_time",
+      "id": "5977320132",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Admin Jobs",
+        "tag": "admin-jobs"
+      },
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "Job Description Hi, I'm Arpana D.R , your Recruiter and guide to joining CSG! We are excited to learn more about you and your unique background. At CSG, you're more than your resume. We want your diverse perspective and unique background to help us enrich the work we do together. We believe that by channelling the power of all, we make ordinary customer and employee experiences extraordinary. This is your opportunity to join one of our high-performing teams. Channel the power of YOU and begin t\u2026",
+      "salary_is_predicted": "0",
+      "created": "2026-11-24T22:10:41Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "CSG",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5977320132?utm_medium=api&utm_source=0571a214",
+      "title": "Product Support Analyst I"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTkwNzI5MDcyIn0.v1zHhBNSYJsVxM8HlJ_pLJUzqj7XSy4d82ltC7myUI0",
+      "latitude": 12.95703,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "id": "5990729072",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "longitude": 77.59837,
+      "created": "2026-12-05T12:45:21Z",
+      "salary_is_predicted": "0",
+      "description": "Senior Product Pricing Analyst Posting Start Date: 12/3/26 At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Description: Job Overview TE Connectivity's Product Pricing Teams determine the price of new and existing products by evaluating cost, marketplace, competitor data, economic conditions, volume, and quality of the product, as well as market positioning. Job Responsibilities:  Inde\u2026",
+      "title": "Senior Product Pricing Analyst",
+      "company": {
+        "display_name": "TE Connectivity",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5990729072?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "latitude": 12.95703,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk3ODAxNDUzOCIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.YyywJv_QJvIjA6CiXp2aFhC7jOqh4PUxa25ywzYDHNI",
+      "id": "5978014538",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka"
+      },
+      "salary_is_predicted": "0",
+      "description": "Senior Product Pricing Analyst Posting Start Date: 11/23/26 At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Description: Job Overview TE Connectivity's Product Pricing Teams determine the price of new and existing products by evaluating cost, marketplace, competitor data, economic conditions, volume, and quality of the product, as well as market positioning. Key Responsibilities:  Ass\u2026",
+      "created": "2026-11-25T12:42:45Z",
+      "longitude": 77.59837,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "TE Connectivity",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5978014538?utm_medium=api&utm_source=0571a214",
+      "title": "Senior Product Pricing Analyst"
+    },
+    {
+      "location": {
+        "display_name": "Hoodi, Bangalore",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore",
+          "Hoodi"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5971212030",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTcxMjEyMDMwIn0.eF2J9FN95uPO0VshjsD00SFHuQug80SACepslENOuU4",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": 12.99422,
+      "title": "Sr Analyst Product Support",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Herbalife",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5971212030?utm_medium=api&utm_source=0571a214",
+      "created": "2026-11-19T12:25:41Z",
+      "longitude": 77.69694,
+      "description": "POSITION SUMMARY STATEMENT: The Senior Product Support Analyst provides advanced technical and functional support for Herbalife digital applications to ensure reliable, high-quality, and customer-focused experiences for users across markets. This role is responsible for investigating, diagnosing, troubleshooting, and coordinating resolution for complex application issues affecting web, mobile, consumer-facing, backend, and integrated applications. The role owns escalated issues through investig\u2026",
+      "salary_is_predicted": "0"
+    },
+    {
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "id": "5999935255",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "contract_time": "full_time",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk5OTM1MjU1In0.kVVof3Gn0B26n3fZaAYljat4RjevXPP1fh67-Wg6zVQ",
+      "title": "Analyst - Product Operations (Payment Gateway)",
+      "redirect_url": "https://www.adzuna.in/details/5999935255?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Cashfree Payments India"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-12-11T22:26:49Z",
+      "description": "About Job Cashfree is seeking a highly skilled Analyst - Product Operations to join our team. As a Analyst you will be responsible for ensuring the smooth operation of our product and services, identifying and resolving technical issues, and implementing process improvements to enhance overall efficiency. This is an exciting opportunity for an experienced engineer who is passionate about operations excellence, problem-solving, and leadership. If you are a motivated and results-driven individual\u2026",
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "5980911747",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "accounting-finance-jobs",
+        "label": "Accounting & Finance Jobs"
+      },
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4MDkxMTc0NyIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.yVorLbz09wL5_Wd2DtAq8OU-c5gGz3fJ4IeM_g1Vl6I",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Goldman Sachs"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5980911747?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Controllers-Product Controllers-Senior Analyst- Bengaluru",
+      "description": "Description Controllers Controllers are responsible for external and internal financial reporting for the firm and its subsidiaries, including the firm\u2019s earnings release and SEC reporting, daily internal management reporting, legal entity reporting, fund accounting for the Firm\u2019s investment funds, and the firm\u2019s compensation accounting functions. Across these functions, Controllers use their expertise to ensure the integrity of financial information and that the firm and its subsidiaries meet \u2026",
+      "salary_is_predicted": "0",
+      "created": "2026-11-27T22:25:37Z"
+    },
+    {
+      "category": {
+        "label": "Accounting & Finance Jobs",
+        "tag": "accounting-finance-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5979866494",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTc5ODY2NDk0In0.H6LKI-QCnKTf6Lzp910DY-bVR-MTJM72KWgUEHsuxiA",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Goldman Sachs"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5979866494?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Controllers-Product Controllers- Snr Analyst- Bengaluru",
+      "salary_is_predicted": "0",
+      "description": "Description CONTROLLERS Controllers ensure that the firm meets all the financial control and reporting obligations of a global, regulated, and public financial institution. Our professionals measure the profitability of, and risks associated with, every aspect of the firm's business. Controllers also ensure that the firm's activities are conducted in compliance with the regulations governing transactions in the financial markets. OUR IMPACT Our teams are responsible for, independent price verif\u2026",
+      "created": "2026-11-26T22:24:36Z"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Wells Fargo"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5990728580?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Risk Analytics Consultant - Product & Valuation Control Analyst",
+      "salary_is_predicted": "0",
+      "description": "About this role: Wells Fargo is seeking a Risk Analytics Consultant In this role, you will:  Participate in less complex analysis and modeling initiatives, and identify opportunity for process production, data reconciliation, and model documentation improvements within Risk Management  Review and analyze programing models to extract data, and manipulate databases to provide statistical and financial modeling, and exercise independent judgment to guide new and existing projects with medium risk \u2026",
+      "created": "2026-12-05T12:44:50Z",
+      "id": "5990728580",
+      "category": {
+        "label": "Accounting & Finance Jobs",
+        "tag": "accounting-finance-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTkwNzI4NTgwIn0.N5-BkbQLJNFMQXytPsGoyhfAmHS2AIWcfMmbXO-kuto"
+    },
+    {
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5989225269",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "latitude": 12.95703,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4OTIyNTI2OSIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.wbgUIrhcGaX9AlEpKcyCY2p1EmVohRu5BGHQ3w7skyg",
+      "redirect_url": "https://www.adzuna.in/details/5989225269?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "display_name": "J&J Family of Companies",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Sr Business Analyst, Digital Product Management",
+      "salary_is_predicted": "0",
+      "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn \u2026",
+      "longitude": 77.59837,
+      "created": "2026-12-04T12:44:36Z"
+    },
+    {
+      "latitude": 12.95703,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5MDQ0NjgzMyIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.duGzhTHlETPdB8Ou_WXOTiKa8B_FdOtr6rlLGYKVuOs",
+      "contract_time": "full_time",
+      "contract_type": "permanent",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "id": "5990446833",
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_is_predicted": "0",
+      "description": "At Johnson & Johnson,we believe health is everything. Our strength in healthcare innovation empowers us to build aworld where complex diseases are prevented, treated, and cured,where treatments are smarter and less invasive, andsolutions are personal.Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity.Learn more a\u2026",
+      "created": "2026-12-05T09:41:55Z",
+      "longitude": 77.59837,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Johnson and Johnson",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5990446833?utm_medium=api&utm_source=0571a214",
+      "title": "Sr Business Analyst, Digital Product Management"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Johnson & Johnson",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5989806387?utm_medium=api&utm_source=0571a214",
+      "title": "Sr Business Analyst, Digital Product Management",
+      "salary_is_predicted": "0",
+      "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn \u2026",
+      "created": "2026-12-04T22:23:57Z",
+      "longitude": 77.59837,
+      "id": "5989806387",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "latitude": 12.95703,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTg5ODA2Mzg3In0.Kd5LE7hIH6CQUOqydUwUXcmOylHX8EqLMkxkUF7rJmY",
+      "contract_time": "full_time"
+    },
+    {
+      "created": "2026-12-01T22:41:19Z",
+      "longitude": 77.59837,
+      "description": "Who we are looking for The Product Development Data Analyst and Client Reporting Specialist will lead the creation of reports for State Street\u2019s Investment Services clients. This includes working closely with data experts in cash, custody data and other product teams to translate complex data into clear, actionable visualizations and reports. The ideal candidate is technically skilled in BI/reporting tools and data warehousing, with a strong capacity to manage stakeholder expectations and deliv\u2026",
+      "salary_is_predicted": "0",
+      "title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.in/details/5984919007?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "State Street"
+      },
+      "contract_time": "full_time",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4NDkxOTAwNyIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.Fszc1Fxzobst8IoDNZK-8zCvbhYBdFxZl7zETmwjiFM",
+      "latitude": 12.95703,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "id": "5984919007",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      }
+    },
+    {
+      "id": "5996474869",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Richmond Town, Bangalore",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore",
+          "Richmond Town"
+        ]
+      },
+      "latitude": 12.9706,
+      "contract_type": "contract",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk2NDc0ODY5In0.C2eLD61sEhycjPfno1LT7vDvhjlwkyq3Xh6SF3Hklf8",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "AgileEngine"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5996474869?utm_medium=api&utm_source=0571a214",
+      "title": "Senior Product Owner ID95926",
+      "description": "We are looking for a Product Owner to lead roadmap enhancements for a loyalty platform and own the business logic and specifications behind it. The mandatory requirements are 4 years as a Product Owner, Business Systems Analyst, Product Manager, or similar role, Agile/Scrum delivery on web-based software, API integrations and event-driven systems, and writing precise technical specifications. RECRUITMENT PROCESS 1. Application \u2014 Share a few details about your experience and background. 2. Codin\u2026",
+      "salary_is_predicted": "0",
+      "created": "2026-12-10T02:55:33Z",
+      "longitude": 77.60024
+    },
+    {
+      "title": "Lead Product Manager",
+      "redirect_url": "https://www.adzuna.in/details/5970546468?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "display_name": "Kwalee",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-11-18T22:23:18Z",
+      "description": "Level Up Your Career! At Kwalee, you\u2019ll join a gaming powerhouse that boasts a mobile empire with 1.5 billion downloads alongside a thriving PC & Console division that has achieved numerous global chart-topping releases across Steam, Consoles, and Amazon, driving millions of Wishlists. Most recently publishing breakout hits such as The Precinct and Town to City. It\u2019s a unique chance to bring your expertise to a global studio that dominates both the mobile and the indie PC and Console space. As \u2026",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5970546468",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "PR, Advertising & Marketing Jobs",
+        "tag": "pr-advertising-marketing-jobs"
+      },
+      "contract_time": "full_time",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTcwNTQ2NDY4In0.zguHOhgAqIrKmw3vHTAPtL-5OiZBofKiWSQcGoO75wE"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5OTE3MjcxNiIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.MYH0bAgOeMyiqBM4kbd0WK7aACsCahRdyCBGkRAoHN4",
+      "id": "5999172716",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "salary_is_predicted": "0",
+      "description": "Job Description - Collaborate with quality engineers, developers, product owners, and business stakeholders to support application testing. - Develop, execute, and maintain manual and automated test cases for enterprise applications. - Write automation scripts using Java, Python, or C# and testing frameworks such as Selenium. - Participate in Agile sprints, reviewing user stories and identifying testing requirements. - Perform functional, integration, API, and database testing to validate appli\u2026",
+      "created": "2026-12-11T12:46:05Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Insight Global",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5999172716?utm_medium=api&utm_source=0571a214",
+      "title": "INTL India - Software Quality Engineer"
+    },
+    {
+      "salary_is_predicted": "0",
+      "description": "About The Team Product Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we\u2019ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of \u2018product\u2019 for our unique customers - ones that have barely shopped online, but are now able to because of Meesho. Fun fact: Nearly 7% of India\u2019s households shop with us. We are driven by a \u2018user-first\u2019 min\u2026",
+      "created": "2026-11-18T18:13:59Z",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Meesho"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5970270562?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Senior Product Manager",
+      "contract_time": "full_time",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTcwMjcwNTYyIn0.QDa3Bd-OMhELpICChYaQMMnruifMQZZtIRQFxvXQg88",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "id": "5970270562",
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      }
+    },
+    {
+      "id": "5971854600",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "latitude": 12.95703,
+      "contract_time": "full_time",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTcxODU0NjAwIn0.--UHAjnW4rvcFlyW34xLVt-_eUVoLfod0TA1gkhxR2o",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "MRI",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5971854600?utm_medium=api&utm_source=0571a214",
+      "title": "Product Owner III",
+      "salary_is_predicted": "0",
+      "description": "Job Title: Product Owner MRI Software is currently seeking a Product Owner to join our Product Management team, focused on developing our investment management software. This individual needs to have experience maintaining product backlogs, documentation, and gathering requirements. In addition, the Product Owner is responsible for developing user stories, translating requirements, producing, and managing product roadmaps and working with the agile programming teams. This position involves clos\u2026",
+      "created": "2026-11-19T22:15:40Z",
+      "longitude": 77.59837
+    },
+    {
+      "created": "2026-11-13T22:25:12Z",
+      "longitude": 77.59837,
+      "description": "Business Analyst Primary Skills CSPO Specialization Product Management: Business Analyst Job requirements Experience Range: With at least 4 to 6 years of experience as a Product Owner or Business Analyst in Agile product management, including hands-on expertise with Blue Yonder applications and substantial exposure to logistics or warehousing domains. Key Responsibilities: 1. Prepare, document, and refine user stories with clear acceptance criteria to ensure readiness for implementation 2. Groo\u2026",
+      "salary_is_predicted": "0",
+      "title": "Business Analyst - R01573140",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.in/details/5964779501?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Brillio"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTY0Nzc5NTAxIn0.u5Sd6_X3KPrscBRtY0ENXZQsUzPEQKtBqU0YUZFgxBw",
+      "latitude": 12.95703,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5964779501"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk2OTU2OTA1MiIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.xCyt8bjyLrOiOIDucaWZ0uCgVNPa2GKozPYQFpsXfBo",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5969569052",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-11-18T06:48:50Z",
+      "description": "Job Description Overview The Sr. Product Owner translates product strategy and roadmap priorities into clear, prioritized work for product and engineering teams. This role owns feature definition, backlog prioritization, acceptance criteria, and day-to-day delivery decisions for assigned products and capabilities. In partnership with the Product Manager, Analysts, engineering teams, and business stakeholders, the Sr. Product Owner ensures solutions address validated user needs, deliver measurab\u2026",
+      "salary_is_predicted": "0",
+      "title": "Senior Product Owner (EMEA Shift) - Technology Solutions- SIO, Bengaluru",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.in/details/5969569052?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Allegis Global Solutions"
+      }
+    },
+    {
+      "created": "2026-11-18T06:48:50Z",
+      "salary_is_predicted": "0",
+      "description": "Job Description Overview The Product Owner II, Business Intelligence partners with business stakeholders and subject matter experts to identify business needs, evaluate opportunities, and validate data and product solutions. This role independently leads defined discovery and onboarding activities, analyzes stakeholder feedback and product insights, and translates findings into clear requirements, recommendations, and measures of success. Working in collaboration with Product Managers, Product \u2026",
+      "title": "Product Owner II (EMEA Shift)- Technology Solutions - SIO, Bengaluru",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Allegis Global Solutions"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5969569058?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTY5NTY5MDU4In0.CWOtoRwedJ1vWxP4Mv0y5LpT1OxbPqUPZA-cbaS69ws",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "id": "5969569058"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Allegis Global Solutions",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5983568755?utm_medium=api&utm_source=0571a214",
+      "title": "Product Owner II",
+      "salary_is_predicted": "0",
+      "description": "Job Description Overview The Product Owner II, Business Intelligence partners with business stakeholders and subject matter experts to identify business needs, evaluate opportunities, and validate data and product solutions. This role independently leads defined discovery and onboarding activities, analyzes stakeholder feedback and product insights, and translates findings into clear requirements, recommendations, and measures of success. Working in collaboration with Product Managers, Product \u2026",
+      "created": "2026-12-01T01:08:45Z",
+      "id": "5983568755",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTgzNTY4NzU1In0.S4HiAZmyy7WMGYHgZWIPAOao_Vzc6cBba_eLB19tuRI"
+    },
+    {
+      "salary_is_predicted": "0",
+      "description": "About Sense Sense is a diverse, collaborative team tackling one of the most universal challenges in today\u2019s workforce. With a mission to change the way companies engage with talent, we\u2019re creating a better experience for employers, recruiters, and candidates. Your work at Sense will impact millions of people around the globe and will be instrumental in evolving an entire industry. Join us in shaping the workforce of the future! Founded in 2015, Sense is a high-growth HR Tech SaaS startup with o\u2026",
+      "created": "2026-11-23T18:16:41Z",
+      "company": {
+        "display_name": "Sense",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5976089566?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Senior Technical Product Manager",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk3NjA4OTU2NiIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.0YuV5TE-qICkg5GQNwFC75J0D5wbncKmeH2jt7Dzi6s",
+      "contract_time": "full_time",
+      "id": "5976089566",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      }
+    },
+    {
+      "salary_is_predicted": "0",
+      "description": "Experience: 2-4 years Department: Engineering Location: Bengaluru | HSR Layout About AppsForBharat AppsForBharat (Sri Mandir App) is building beautifully crafted, AI-first consumer experiences that help millions of Indians connect with spirituality and culture. We\u2019re backed by Peak XV Partners, Elevation, Fundamentum, and other top-tier investors, and are one of India\u2019s fastest-growing Series C consumer-tech companies. Our flagship product, Sri Mandir, is the world\u2019s largest platform for Hindu \u2026",
+      "created": "2026-11-28T18:16:57Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "AppsForBharat",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5981754868?utm_medium=api&utm_source=0571a214",
+      "title": "Business Analyst",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4MTc1NDg2OCIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.Qtfb040eHAQsyuZI_6QKqQWAoTw-HJ23DbfWrn6i0dM",
+      "contract_time": "full_time",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "id": "5981754868",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      }
+    },
+    {
+      "description": "Razorpay is one of India\u2019s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we\u2019ve since grown into a fintech powerhouse driving India\u2019s digital payment revolution. Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow. From building AI-na\u2026",
+      "salary_is_predicted": "0",
+      "salary_min": 180,
+      "created": "2026-12-11T22:13:37Z",
+      "company": {
+        "display_name": "Razorpay",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5999902475?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Product Marketing Manager",
+      "salary_max": 180,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk5OTAyNDc1In0.CAVGuhQqynr-n4sYPCEjohFFPYWNjqhaeWwq7n8aEws",
+      "contract_time": "full_time",
+      "id": "5999902475",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Sales Jobs",
+        "tag": "sales-jobs"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      }
+    },
+    {
+      "title": "Senior Product Manager",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Meesho"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5971865548?utm_medium=api&utm_source=0571a214",
+      "created": "2026-11-19T22:23:08Z",
+      "longitude": 77.59837,
+      "description": "About the Team Product Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we\u2019ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of \u2018product\u2019 for our unique customers - ones that have barely shopped online, but are now able to because of Meesho. Fun fact: Nearly 7% of India\u2019s households shop with us.  We are driven by a \u2018user-first\u2019 mi\u2026",
+      "salary_is_predicted": "0",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5971865548",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "contract_time": "full_time",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTcxODY1NTQ4In0.p4VDk6JT8urFWIi_PcfW8qHjY97_fAycT7TrNKPhtC4",
+      "latitude": 12.95703
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTg5MjI1MjcwIn0.DdgJPaqXZk2sznXA1rFWl01sibIWYVcGxAGQsTYw6SI",
+      "latitude": 12.95703,
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5989225270",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "longitude": 77.59837,
+      "created": "2026-12-04T12:44:36Z",
+      "salary_is_predicted": "0",
+      "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn \u2026",
+      "title": "Business Lead, Digital Product Management",
+      "redirect_url": "https://www.adzuna.in/details/5989225270?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "J&J Family of Companies"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "created": "2026-12-04T22:09:31Z",
+      "longitude": 77.59837,
+      "salary_is_predicted": "0",
+      "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn \u2026",
+      "title": "Business Lead, Digital Product Management",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.in/details/5989785653?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Johnson & Johnson"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTg5Nzg1NjUzIn0.kO3Nq0xGBQvNkFOifOenXq6D78oPpqOyD30ze_w0Aso",
+      "contract_time": "full_time",
+      "latitude": 12.95703,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "id": "5989785653",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "title": "Business Lead, Digital Product Management",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Johnson and Johnson"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5990446815?utm_medium=api&utm_source=0571a214",
+      "created": "2026-12-05T09:41:55Z",
+      "longitude": 77.59837,
+      "salary_is_predicted": "0",
+      "description": "At Johnson & Johnson,we believe health is everything. Our strength in healthcare innovation empowers us to build aworld where complex diseases are prevented, treated, and cured,where treatments are smarter and less invasive, andsolutions are personal.Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity.Learn more a\u2026",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka"
+      },
+      "id": "5990446815",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTkwNDQ2ODE1In0.77OlGDbvcRF2PsKQcK4q12O1u7fAoXMigI9CSKeOeLE",
+      "contract_time": "full_time",
+      "contract_type": "permanent",
+      "latitude": 12.95703
+    },
+    {
+      "latitude": 12.95703,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTc0MzQ1OTI3In0.6upBJGFY4FPX9LB7sP3GSq0i6S3_o4CNNOtcEzoPh3o",
+      "contract_time": "full_time",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5974345927",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "Summary of Position: The Lead Business Analyst supports the strategy, discovery, development, and delivery of the ISS digital product portfolio. The role translates complex business, customer, process, data, and technical needs into clear, testable requirements that enable high-quality product delivery. This role serves as a bridge among business stakeholders, Product Owners, customers, UX, Architecture, Backend, Frontend, QA, DevOps, Data teams, and third-party partners. The Lead Business Anal\u2026",
+      "salary_is_predicted": "0",
+      "longitude": 77.59837,
+      "created": "2026-11-21T22:26:48Z",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Alcon Research"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5974345927?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Principal I, IT Business Systems Analysis (Lead Business Analyst)"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Colt Technology Services",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5990429184?utm_medium=api&utm_source=0571a214",
+      "title": "Java Full Stack Developer",
+      "description": "Job ID:37004 Grade: PT2 Advance Work arrangement: Hybrid Employment type: Full-time Core technologies: Angular, Java, Spring Boot Why we need this role We are seeking a Senior Full Stack Developer to design, build, and maintain enterprise web applications using Angular, Java, and Spring Boot. The role combines hands-on frontend and backend development, contributions to solution design, API integration, code reviews, and mentoring. Working with architects, product owners, business analysts, and \u2026",
+      "salary_is_predicted": "0",
+      "created": "2026-12-05T09:24:12Z",
+      "longitude": 77.59837,
+      "id": "5990429184",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "latitude": 12.95703,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTkwNDI5MTg0In0.BPyYoylFUlWGRHw-Ja9sMlWR-IddJHrdM1koHht6slo"
+    },
+    {
+      "title": "Salesforce Developer",
+      "salary_max": 3000000,
+      "redirect_url": "https://www.adzuna.in/details/5994081817?utm_medium=api&utm_source=0571a214",
+      "company": {
+        "display_name": "viraaj hr solutions",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-12-08T09:44:05Z",
+      "description": "About the Opportunity A fast-scaling technology solutions provider operating in the enterprise SaaS and digital transformation space, we empower global clients with cloud-first CRM strategies built on the Salesforce platform. Our developers architect and deliver scalable, secure, and integrated Salesforce solutions\u2014from Service Cloud and Sales Cloud customizations to Lightning Web Components and API integrations\u2014that drive measurable business value for Fortune 1000 and mid-market clients. Role \u2026",
+      "salary_is_predicted": "0",
+      "salary_min": 2000000,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ]
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "id": "5994081817",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk0MDgxODE3In0.TFMtM0ntfAvapMTP8dTyDtr70V1Uw81ck5oiMoC93GY",
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Embark Services Private Limited"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5973147279?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Product Manager (AI Products)",
+      "description": "Education/Experience: \u00b7 Bachelor's degree in Business Administration, Computer Science, Information Systems, or related field preferred. \u00b7 3 years of experience as a Product Manager, Product Owner, Business Analyst, or similar role in a technology environment. \u00b7 Demonstrated experience working with Agile/Scrum teams, writing or refining user stories, and managing product backlogs. \u00b7 Experience partnering with business stakeholders or business Product Owners to translate requirements into techni\u2026",
+      "salary_is_predicted": "0",
+      "longitude": 77.5822,
+      "created": "2026-11-20T22:52:39Z",
+      "id": "5973147279",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore",
+          "Cahmrajendrapet"
+        ],
+        "display_name": "Cahmrajendrapet, Bangalore",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "latitude": 12.96745,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTczMTQ3Mjc5In0.L8G9psjpCxrPskNTCR7cKZFItsPGJu90X81bX2OZ3Ow",
+      "contract_type": "permanent"
+    },
+    {
+      "id": "5980342115",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "location": {
+        "display_name": "New Thippasandra, Bangalore",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore",
+          "New Thippasandra"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "latitude": 12.98005,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk4MDM0MjExNSIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.v8hWTh-0aq3jHRkiFHxntabP0QFnLpUeAB8GeRjfAec",
+      "contract_time": "full_time",
+      "contract_type": "permanent",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Rapsys Technologies Pte Ltd."
+      },
+      "redirect_url": "https://www.adzuna.in/details/5980342115?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Qualtrics/Survey Programmer",
+      "salary_is_predicted": "0",
+      "description": " We're Hiring: Qualtrics/Survey Programmer!  We are seeking a detail-oriented Qualtrics/Survey Programmer to design, build, and deploy advanced online surveys and data collection solutions. The ideal candidate has 3 years of experience with Qualtrics, survey logic, and integrations to deliver robust, respondent-friendly instruments that support research and product decisions.  Location: Bangalore Urban, India \u23f0 Work Mode: Flexible office & remote  Role: Qualtrics/Survey Programmer What You'll D\u2026",
+      "longitude": 77.66033,
+      "created": "2026-11-27T10:25:20Z"
+    },
+    {
+      "company": {
+        "display_name": "Conduent",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5977322292?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "App Dev & Support Engineer III",
+      "description": "Description JD for Senior QA Test Lead (C07) Experience: 8 Years Employment Type: Full-Time Job Summary We are seeking an experienced Senior QA Test Lead with strong expertise in Manual Testing, US Healthcare Domain (Preference), and Web Application Testing . The ideal candidate will lead QA teams, drive test strategy, manage releases, ensure quality delivery, and collaborate with business and technology stakeholders in an Agile environment. Key Responsibilities Lead and mentor QA teams across \u2026",
+      "salary_is_predicted": "0",
+      "longitude": 77.59837,
+      "created": "2026-11-24T22:13:08Z",
+      "id": "5977322292",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "latitude": 12.95703,
+      "contract_time": "full_time",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTc3MzIyMjkyIn0.B0lTeJ_gPvMoMZJWJEBi3XOUsA2EmyvFNfiS-vDwuY4"
+    },
+    {
+      "contract_time": "full_time",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk5NTk1MDU4MCIsInMiOiJGbHc4eXdyMjhSR0ZGYWpxcE1HbGp3In0.4RuQC5zhiiPZ21Aw3eh8YLku7lHCpP5jA5CldOHPTC8",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5995950580",
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_is_predicted": "0",
+      "description": "Are you excited about turning complex financial data into trusted, actionable insights that help Amazon operate more efficiently across the globe? The ASFT RoW [Rest of World] fin tech team is looking for a Data Engineer to help build and scale a unified data platform that supports 100  active finance users across 11 countries accounting for ~ 15 Bn USD in annual costs. The Ops finance business relies heavily on the operations and finance datasets to track key cost performance metrics (viz. Cos\u2026",
+      "created": "2026-12-09T18:12:39Z",
+      "company": {
+        "display_name": "ASSPL - Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5995950580?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer, WW Ops Finance S&A"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTk2MjYxMTk5In0.BuKPOqN4JDseVfFM2c_xUHdaJZKCy-hslKmcFsY_3Ns",
+      "id": "5996261199",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "location": {
+        "display_name": "Bangalore, Karnataka",
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you a\u2026",
+      "salary_is_predicted": "0",
+      "created": "2026-12-09T22:20:57Z",
+      "company": {
+        "display_name": "Okta",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5996261199?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Senior Business Technology Analyst"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTc1MjUwMDk5In0.lr82pWbKecw0oMmO5CO06AZZCtjNVcOnEhjhebSkogs",
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore"
+        ],
+        "display_name": "Bangalore, Karnataka",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5975250099",
+      "created": "2026-11-22T22:19:16Z",
+      "description": "The Role As a Frontend Engineer on our Schedule Mapping team, you will build the tools our operations analysts use every day to review how a customer's construction schedule maps to their 3D building model. Those reviews decide what customers see when they ask whether their project is on schedule, so the tools need to be fast, reliable, and comfortable to use for hours at a time. You will own features end to end: review workflows for analysts and senior analysts, job management screens that rep\u2026",
+      "salary_is_predicted": "0",
+      "title": "Software Engineer Frontend, India",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Doxel"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5975250099?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "company": {
+        "display_name": "VDart Software Services Pvt. Ltd.",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "redirect_url": "https://www.adzuna.in/details/5993596799?utm_medium=api&utm_source=0571a214",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Senior QA Engineer",
+      "salary_is_predicted": "0",
+      "description": "Senior QA Engineer About the Role We are hiring a hands-on Senior QA Engineer with 5 7 years of experience in quality assurance across web and enterprise applications. You will be responsible for test planning, manual testing, API and database validation, defect management, accessibility testing, and release-quality assurance. The role requires strong analytical skills and close collaboration with developers, business analysts, product owners, and DevOps teams. Location: Chennai Employment Type\u2026",
+      "longitude": 77.60024,
+      "created": "2026-12-08T00:28:53Z",
+      "id": "5993596799",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "location": {
+        "area": [
+          "India",
+          "Karnataka",
+          "Bangalore",
+          "Richmond Town"
+        ],
+        "display_name": "Richmond Town, Bangalore",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "latitude": 12.9706,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRmx3OHl3cjI4UkdGRmFqcXBNR2xqdyIsImkiOiI1OTkzNTk2Nzk5In0.uLNOMA-YWTX9qk3bJl9YmcrizhtWfko0U-wXJxU61r0"
+    }
+  ]
+}
