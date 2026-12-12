@@ -56,8 +56,10 @@ flowchart TD
 
 ## Two-Minute Setup
 
+Requires **Python 3.11–3.13** (`pydantic==2.10.6` / `pydantic-core==2.27.2` has prebuilt wheels up to Python 3.13).
+
 ```bash
-python3 -m venv .venv
+python3.13 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env
