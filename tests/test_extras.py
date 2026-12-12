@@ -247,10 +247,29 @@ def test_cross_run_currency_saved_from_clarify_answers(monkeypatch) -> None:
     )
 
 
-def test_streamlit_app_imports_cleanly() -> None:
+def test_streamlit_app_imports_cleanly(monkeypatch) -> None:
+    import os
+
     root = str(Path(__file__).resolve().parents[1])
     if root not in sys.path:
         sys.path.insert(0, root)
     app_module = importlib.import_module("app")
     assert hasattr(app_module, "main")
     assert callable(app_module.main)
+
+    monkeypatch.delenv("GOOGLE_API_KEY", raising=False)
+    monkeypatch.delenv("ADZUNA_APP_ID", raising=False)
+    monkeypatch.delenv("ADZUNA_APP_KEY", raising=False)
+    monkeypatch.setattr(
+        app_module.st,
+        "secrets",
+        {
+            "GOOGLE_API_KEY": "secret-google-key",
+            "ADZUNA_APP_ID": "secret-adzuna-id",
+            "ADZUNA_APP_KEY": "secret-adzuna-key",
+        },
+    )
+    app_module._load_streamlit_secrets()
+    assert os.environ["GOOGLE_API_KEY"] == "secret-google-key"
+    assert os.environ["ADZUNA_APP_ID"] == "secret-adzuna-id"
+    assert os.environ["ADZUNA_APP_KEY"] == "secret-adzuna-key"

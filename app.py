@@ -1,6 +1,7 @@
 """Minimal Streamlit UI for Talent Market Scout with LangGraph interrupt() and Store memory."""
 
 import json
+import os
 import sys
 import uuid
 from pathlib import Path
@@ -15,6 +16,27 @@ from streamlit.runtime import exists as streamlit_runtime_exists
 SRC_DIR = Path(__file__).resolve().parent / "src"
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
+
+
+def _load_streamlit_secrets() -> None:
+    """Copy configured keys from st.secrets into os.environ before scout.config loads."""
+    secret_keys = (
+        "GOOGLE_API_KEY",
+        "ADZUNA_APP_ID",
+        "ADZUNA_APP_KEY",
+        "GEMINI_MODEL",
+        "GEMINI_FALLBACK_MODEL",
+    )
+    try:
+        secrets = st.secrets
+        for key in secret_keys:
+            if key in secrets and str(secrets[key]).strip():
+                os.environ.setdefault(key, str(secrets[key]).strip())
+    except Exception:  # noqa: BLE001
+        pass
+
+
+_load_streamlit_secrets()
 
 from scout.brief import DEMAND_ONLY_CAVEAT, render_brief_markdown  # noqa: E402
 from scout.graph import build_graph  # noqa: E402
