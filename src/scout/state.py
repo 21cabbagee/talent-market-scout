@@ -24,6 +24,8 @@ class ScoutState(TypedDict, total=False):
     search_plan: Optional[dict[str, Any]]
     postings: Annotated[list[dict[str, Any]], _merge_postings]
     fetch_attempts: int
+    save_raw: bool
+    raw_save_dir: Optional[str]
     analysis_results: Optional[dict[str, Any]]
     brief: Optional[dict[str, Any]]
     run_notes: Annotated[list[str], operator.add]

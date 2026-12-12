@@ -1,11 +1,51 @@
 """Tests for Phase 3 LangGraph clarify-or-skip routing, interrupt(), and Command(resume=...)."""
 
+import pytest
 from langgraph.types import Command
 
 import scout.nodes as nodes_mod
+import scout.tools as tools_mod
 from scout.graph import build_graph
 from scout.nodes import ClarifiedFields
-from scout.schemas import ClarifyingDecision
+from scout.schemas import ClarifyingDecision, SearchPlan
+
+
+class _FakeToolLLM:
+    def bind_tools(self, tools):
+        return self
+
+    def invoke(self, messages):
+        class _Resp:
+            tool_calls = []
+
+        return _Resp()
+
+
+@pytest.fixture(autouse=True)
+def _mock_fetch_dependencies(monkeypatch):
+    monkeypatch.setattr(nodes_mod, "_get_llm", lambda *args, **kwargs: _FakeToolLLM())
+    monkeypatch.setattr(
+        tools_mod,
+        "fetch_adzuna_jobs",
+        lambda **kwargs: {
+            "ok": True,
+            "postings": [
+                {
+                    "id": f"stub-{i}",
+                    "title": kwargs.get("query", "Role"),
+                    "company": f"Co {i}",
+                    "location": kwargs.get("location", "Remote"),
+                    "description": "Test posting",
+                    "salary_is_predicted": False,
+                    "currency": "INR",
+                    "salary_period": "unknown",
+                }
+                for i in range(5)
+            ],
+            "total_available": 5,
+            "error": None,
+        },
+    )
 
 
 def _get_interrupt_payload(graph, config, invoke_result):
@@ -21,14 +61,23 @@ def _get_interrupt_payload(graph, config, invoke_result):
 
 def test_clear_request_skips_pause(monkeypatch):
     def fake_structured(schema, messages):
-        assert schema is ClarifyingDecision
-        return ClarifyingDecision(
-            is_clear=True,
-            extracted_role="Data Analyst",
-            extracted_location="Bangalore",
-            extracted_currency="INR",
-            questions=[],
-        )
+        if schema is ClarifyingDecision:
+            return ClarifyingDecision(
+                is_clear=True,
+                extracted_role="Data Analyst",
+                extracted_location="Bangalore",
+                extracted_currency="INR",
+                questions=[],
+            )
+        if schema is SearchPlan:
+            return SearchPlan(
+                title_variants=["Data Analyst"],
+                location="Bangalore",
+                country_code="in",
+                max_days_old=30,
+                target_count=5,
+            )
+        raise AssertionError(f"Unexpected schema {schema}")
 
     monkeypatch.setattr(nodes_mod, "_invoke_structured_with_fallback", fake_structured)
     graph = build_graph()
@@ -41,7 +90,7 @@ def test_clear_request_skips_pause(monkeypatch):
     assert result["role"] == "Data Analyst"
     assert result["location"] == "Bangalore"
     assert result["clarifying_questions"] == []
-    assert result["status"] == "planned_stub"
+    assert result["status"] == "analysed_stub"
 
 
 def test_ambiguous_request_pauses_and_resumes_with_command(monkeypatch):
@@ -63,6 +112,14 @@ def test_ambiguous_request_pauses_and_resumes_with_command(monkeypatch):
                 seniority="Senior",
                 currency="USD",
                 is_vague_answer=False,
+            )
+        if schema is SearchPlan:
+            return SearchPlan(
+                title_variants=["Backend Software Engineer"],
+                location="Austin, Texas",
+                country_code="us",
+                max_days_old=30,
+                target_count=5,
             )
         raise AssertionError(f"Unexpected schema {schema}")
 
@@ -88,7 +145,7 @@ def test_ambiguous_request_pauses_and_resumes_with_command(monkeypatch):
     assert resumed_out["role"] == "Backend Software Engineer"
     assert resumed_out["location"] == "Austin, Texas"
     assert resumed_out["currency"] == "USD"
-    assert resumed_out["status"] == "planned_stub"
+    assert resumed_out["status"] == "analysed_stub"
     assert any("Clarification answers received" in note for note in resumed_out["run_notes"])
 
 
@@ -107,6 +164,14 @@ def test_vague_answer_is_logged_and_does_not_re_ask(monkeypatch):
                 location="Texas",
                 is_vague_answer=True,
                 vagueness_note="User answered 'anywhere' without specifying a city or specialty.",
+            )
+        if schema is SearchPlan:
+            return SearchPlan(
+                title_variants=["Software Engineer"],
+                location="Texas",
+                country_code="us",
+                max_days_old=30,
+                target_count=5,
             )
         raise AssertionError(f"Unexpected schema {schema}")
 
