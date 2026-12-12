@@ -22,6 +22,7 @@ def _merge_batch_extractions(
 
 class ScoutState(TypedDict, total=False):
     raw_request: str
+    user_id: Optional[str]
     role: Optional[str]
     location: Optional[str]
     seniority: Optional[str]

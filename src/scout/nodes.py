@@ -1,11 +1,13 @@
 """LangGraph nodes and routing functions for the Talent Market Scout Agent."""
 
 import json
+import re
 from pathlib import Path
 from typing import Any, Literal
 
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
+from langgraph.store.base import BaseStore
 from langgraph.types import Send, interrupt
 from pydantic import BaseModel, Field
 
@@ -65,12 +67,52 @@ def _invoke_structured_with_fallback(schema: type[BaseModel], messages: list[Any
 _ORIGINAL_INVOKE_STRUCTURED = _invoke_structured_with_fallback
 
 
-def intake_node(state: ScoutState) -> dict[str, Any]:
-    """Copy raw hiring request into state and initialize clean run defaults."""
+_EXPLICIT_CURRENCY_RE = re.compile(
+    r"(?:\b(?:USD|INR|GBP|EUR|CAD|AUD|SGD|dollars?|rupees?|pounds?|euros?)\b|[$£€₹])",
+    re.IGNORECASE,
+)
+
+
+def _resolve_user_id(state: ScoutState) -> str:
+    return (state.get("user_id") or "default_user").strip() or "default_user"
+
+
+def _has_explicit_currency(text: str) -> bool:
+    return bool(_EXPLICIT_CURRENCY_RE.search(text or ""))
+
+
+def _save_preferred_currency(store: BaseStore | None, user_id: str, currency: str) -> None:
+    if store is not None and currency:
+        store.put(("preferences", user_id), "currency", {"preferred_currency": currency})
+
+
+def intake_node(state: ScoutState, *, store: BaseStore | None = None) -> dict[str, Any]:
+    """Copy raw hiring request into state, load saved currency preference if needed, and init defaults."""
     raw = (state.get("raw_request") or "").strip()
-    currency = (state.get("currency") or "INR").strip().upper()
+    user_id = _resolve_user_id(state)
+    notes: list[str] = []
+
+    explicit_state_currency = state.get("currency")
+    if explicit_state_currency and str(explicit_state_currency).strip():
+        currency = str(explicit_state_currency).strip().upper()
+    elif _has_explicit_currency(raw):
+        currency = "INR"
+    elif store is not None:
+        pref_item = store.get(("preferences", user_id), "currency")
+        saved_ccy = (pref_item.value or {}).get("preferred_currency") if pref_item else None
+        if saved_ccy:
+            currency = str(saved_ccy).strip().upper()
+            notes.append(
+                f"Loaded preferred currency '{currency}' from LangGraph Store for user '{user_id}'."
+            )
+        else:
+            currency = "INR"
+    else:
+        currency = "INR"
+
     return {
         "raw_request": raw,
+        "user_id": user_id,
         "role": state.get("role"),
         "location": state.get("location"),
         "seniority": state.get("seniority"),
@@ -82,6 +124,7 @@ def intake_node(state: ScoutState) -> dict[str, Any]:
         "save_raw": bool(state.get("save_raw", False)),
         "raw_save_dir": state.get("raw_save_dir"),
         "output_dir": state.get("output_dir"),
+        "run_notes": notes,
         "status": "intake",
     }
 
@@ -98,7 +141,7 @@ Rules:
 """
 
 
-def check_clarity_node(state: ScoutState) -> dict[str, Any]:
+def check_clarity_node(state: ScoutState, *, store: BaseStore | None = None) -> dict[str, Any]:
     """Evaluate request ambiguity using Gemini structured output (ClarifyingDecision)."""
     if state.get("clarification_done"):
         return {"status": "clarity_checked"}
@@ -117,11 +160,20 @@ def check_clarity_node(state: ScoutState) -> dict[str, Any]:
     ]
     decision: ClarifyingDecision = _invoke_structured_with_fallback(ClarifyingDecision, messages)
 
-    currency = (
-        decision.extracted_currency.strip().upper()
-        if decision.extracted_currency
-        else state.get("currency", "INR")
-    )
+    user_id = _resolve_user_id(state)
+    saved_pref = store.get(("preferences", user_id), "currency") if store is not None else None
+    has_saved_pref = bool(saved_pref and (saved_pref.value or {}).get("preferred_currency"))
+
+    if decision.extracted_currency and decision.extracted_currency.strip():
+        extracted_ccy = decision.extracted_currency.strip().upper()
+        if _has_explicit_currency(raw_request) or not has_saved_pref:
+            currency = extracted_ccy
+            if _has_explicit_currency(raw_request):
+                _save_preferred_currency(store, user_id, currency)
+        else:
+            currency = state.get("currency", "INR")
+    else:
+        currency = state.get("currency", "INR")
 
     return {
         "role": decision.extracted_role or state.get("role"),
@@ -173,7 +225,7 @@ class ClarifiedFields(BaseModel):
     )
 
 
-def apply_answers_node(state: ScoutState) -> dict[str, Any]:
+def apply_answers_node(state: ScoutState, *, store: BaseStore | None = None) -> dict[str, Any]:
     """Merge user clarification answers into state, log vague answers, and mark clarification_done."""
     questions = state.get("clarifying_questions", [])
     raw_answers = state.get("clarification_answers")
@@ -214,11 +266,11 @@ def apply_answers_node(state: ScoutState) -> dict[str, Any]:
                 f"Vague clarification answer recorded: {resolved.vagueness_note or answers_text}. "
                 "Proceeding with broad search defaults."
             )
-        currency = (
-            resolved.currency.strip().upper()
-            if resolved.currency
-            else state.get("currency", "INR")
-        )
+        if resolved.currency and resolved.currency.strip():
+            currency = resolved.currency.strip().upper()
+            _save_preferred_currency(store, _resolve_user_id(state), currency)
+        else:
+            currency = state.get("currency", "INR")
         return {
             "role": resolved.role or state.get("role") or state.get("raw_request"),
             "location": resolved.location or state.get("location") or "Remote",

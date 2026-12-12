@@ -2,6 +2,7 @@
 
 from langgraph.checkpoint.memory import MemorySaver
 from langgraph.graph import END, START, StateGraph
+from langgraph.store.memory import InMemoryStore
 
 from scout.nodes import (
     aggregate_analysis_node,
@@ -23,7 +24,7 @@ from scout.nodes import (
 from scout.state import ScoutState
 
 
-def build_graph(checkpointer=None):
+def build_graph(checkpointer=None, store=None):
     """Build and compile the Talent Market Scout StateGraph."""
     builder = StateGraph(ScoutState)
 
@@ -73,4 +74,5 @@ def build_graph(checkpointer=None):
     builder.add_edge("write_brief", END)
 
     memory = checkpointer if checkpointer is not None else MemorySaver()
-    return builder.compile(checkpointer=memory)
+    memory_store = store if store is not None else InMemoryStore()
+    return builder.compile(checkpointer=memory, store=memory_store)
