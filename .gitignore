@@ -1,0 +1,23 @@
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw API caches (keep tracked sample folders only)
+samples/raw/*.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
